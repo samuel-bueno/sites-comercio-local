@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samuel Bueno · Sites para comércio local</title>
+<meta name="description" content="Portfólio de Samuel Bueno: sites de exemplo para hamburgueria, salão de beleza, imobiliária, dentista e pet shop.">
+<meta property="og:title" content="Samuel Bueno · Sites para comércio local">
+<meta property="og:description" content="Cinco sites de exemplo para negócios locais de Campinas e região.">
+<meta property="og:image" content="thumbs/hamburgueria.jpg">
+<meta name="theme-color" content="#f4f1ea">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&family=Instrument+Serif&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f1ea; --card: #fffdf8; --ink: #1f1e1b; --muted: #5d5a52; --line: #dcd6c9; --accent: #2f5d50;
+    --serif: "Instrument Serif", Georgia, serif; --sans: "Instrument Sans", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--ink); font: 17px/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(1200px, 100% - 32px); margin-inline: auto; }
+  header { padding: 72px 0 48px; border-bottom: 1px solid var(--line); }
+  .name { font-size: 14px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); }
+  h1 { font: 400 clamp(40px, 6vw, 76px)/1.02 var(--serif); letter-spacing: -.01em; margin: 16px 0 20px; max-width: 14em; }
+  .lead { color: var(--muted); max-width: 36em; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 600; text-decoration: none; transition: transform .2s, background-color .2s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: translateY(0) scale(.98); }
+  .btn--solid { background: var(--ink); color: var(--bg); }
+  .btn--line { border: 1px solid var(--ink); }
+  main { padding: 56px 0 80px; }
+  h2 { font: 400 clamp(28px, 3vw, 40px)/1.1 var(--serif); margin-bottom: 28px; }
+  .grid { display: grid; gap: 28px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); list-style: none; padding: 0; }
+  .card { display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; transition: transform .25s, box-shadow .25s; }
+  .card:hover, .card:focus-visible { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgba(31, 30, 27, .35); }
+  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .shot { aspect-ratio: 16 / 10; overflow: hidden; border-bottom: 1px solid var(--line); background: var(--line); }
+  .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .6s; }
+  .card:hover .shot img { transform: scale(1.03); }
+  .info { padding: 18px 20px 22px; }
+  .tag { font-size: 13px; font-weight: 600; color: var(--accent); }
+  h3 { font: 400 27px/1.15 var(--serif); margin: 4px 0 6px; }
+  .info p { color: var(--muted); font-size: 15px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="name">Samuel Bueno</p>
+    <h1>Sites para comércio local em Campinas e região</h1>
+    <p class="lead">Cada site abaixo foi feito para um tipo de negócio: o cliente encontra o que procura, vê fotos e preços e fala com a loja pelo WhatsApp. Funcionam no celular e no computador.</p>
+    <div class="actions">
+      <a class="btn btn--solid" href="https://wa.me/5519992862210?text=Ol%C3%A1%2C%20Samuel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20site." target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp</a>
+      <a class="btn btn--line" href="#sites">Ver os sites</a>
+    </div>
+  </div>
+</header>
+
+<main id="sites">
+  <div class="wrap">
+    <h2>Sites</h2>
+    <ul class="grid">
+      <li><a class="card" href="hamburgueria/">
+        <div class="shot"><img src="thumbs/hamburgueria.jpg" width="1440" height="900" alt="Página inicial do site da hamburgueria Estalo" loading="lazy"></div>
+        <div class="info"><p class="tag">Hamburgueria · Exemplo</p><h3>Estalo Smash Burger</h3><p>Cardápio com preços, combos e pedido pelo WhatsApp.</p></div>
+      </a></li>
+      <li><a class="card" href="salao-de-beleza/">
+        <div class="shot"><img src="thumbs/salao-de-beleza.jpg" width="1440" height="900" alt="Página inicial do site do salão Quilate Ateliê de Beleza" loading="lazy"></div>
+        <div class="info"><p class="tag">Salão de beleza · Exemplo</p><h3>Quilate Ateliê de Beleza</h3><p>Serviços, equipe e agendamento de horário.</p></div>
+      </a></li>
+      <li><a class="card" href="imobiliaria/">
+        <div class="shot"><img src="thumbs/imobiliaria.jpg" width="1440" height="900" alt="Página inicial do site da Arquétipo Imóveis" loading="lazy"></div>
+        <div class="info"><p class="tag">Corretor de imóveis · Exemplo</p><h3>Arquétipo Imóveis</h3><p>Imóveis à venda com fotos e contato direto com o corretor.</p></div>
+      </a></li>
+      <li><a class="card" href="dentista/">
+        <div class="shot"><img src="thumbs/dentista.jpg" width="1440" height="900" alt="Página inicial do site da Brisamar Odontologia" loading="lazy"></div>
+        <div class="info"><p class="tag">Consultório odontológico · Exemplo</p><h3>Brisamar Odontologia</h3><p>Tratamentos, primeira consulta e marcação pelo WhatsApp.</p></div>
+      </a></li>
+      <li><a class="card" href="petshop/">
+        <div class="shot"><img src="thumbs/petshop.jpg" width="1440" height="900" alt="Página inicial do site do Bigodim Pet Shop" loading="lazy"></div>
+        <div class="info"><p class="tag">Pet shop · Exemplo</p><h3>Bigodim Pet Shop</h3><p>Loja de ração e acessórios com sacola de pedido e banho e tosa.</p></div>
+      </a></li>
+    </ul>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Samuel Bueno · (19) 99286-2210</span>
+    <span>Os negócios marcados como exemplo são fictícios. Fotos via Unsplash.</span>
+  </div>
+</footer>
+</body>
+</html>

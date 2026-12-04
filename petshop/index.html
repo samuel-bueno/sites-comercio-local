@@ -1,0 +1,1409 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bigodim Pet Shop · Ração e acessórios com entrega hoje em Indaiatuba</title>
+<meta name="description" content="Pet shop de bairro no Centro de Indaiatuba. Ração, petiscos, brinquedos e camas com entrega no mesmo dia, assinatura de ração com 5% de desconto e banho e tosa com busca em casa.">
+<meta name="theme-color" content="#FFF8EE">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Bigodim Pet Shop">
+<meta property="og:title" content="Bigodim Pet Shop · Indaiatuba">
+<meta property="og:description" content="Ração acabou? Chega hoje na sua porta. Monte o pedido e envie pelo WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=1200&h=630&q=75">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23FF7A2F'/%3E%3Ccircle cx='13.5' cy='14.5' r='3.2' fill='%23fff'/%3E%3Ccircle cx='26.5' cy='14.5' r='3.2' fill='%23fff'/%3E%3Ccircle cx='9' cy='21.5' r='2.7' fill='%23fff'/%3E%3Ccircle cx='31' cy='21.5' r='2.7' fill='%23fff'/%3E%3Cpath d='M20 20.5c-4.4 0-7.6 4.8-7.6 7.6 0 2.3 1.9 3.4 3.8 3.4s2.3-.9 3.8-.9 1.9.9 3.8.9 3.8-1.1 3.8-3.4c0-2.8-3.2-7.6-7.6-7.6Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PetStore",
+  "name": "Bigodim Pet Shop",
+  "address": { "@type": "PostalAddress", "streetAddress": "Av. Presidente Vargas, 1520", "addressLocality": "Indaiatuba", "addressRegion": "SP", "addressCountry": "BR" },
+  "openingHours": ["Mo-Fr 09:00-19:00", "Sa 09:00-17:00", "Su 09:00-13:00"]
+}
+</script>
+<style>
+/* =========================================================
+   Bigodim Pet Shop — demo de portfólio
+   Creme, tangerina, folha e céu · Baloo 2 + Nunito
+   ========================================================= */
+:root{
+  --bg:#FFF8EE;
+  --bg-2:#FFEFD9;
+  --surface:#FFFFFF;
+  --ink:#22223B;
+  --ink-2:#4B4B63;
+  --ink-3:#62627A;
+  --tang:#FF7A2F;
+  --tang-600:#E2601A;
+  --tang-ink:#B5470C;
+  --tang-50:#FFE8D9;
+  --leaf:#2F9E6E;
+  --leaf-ink:#1E7A53;
+  --leaf-50:#E1F5EA;
+  --sky:#5BB8F5;
+  --sky-50:#E2F2FD;
+  --butter:#FFD166;
+  --butter-50:#FFF4D6;
+  --rose:#FF8FA3;
+  --rose-50:#FFE7EC;
+  --line:rgba(34,34,59,.1);
+  --line-2:rgba(34,34,59,.18);
+  --wa:#17A34A;
+  --wa-600:#128A3E;
+  --danger:#B42318;
+
+  --radius-sm:12px;
+  --radius:18px;
+  --radius-lg:26px;
+  --radius-xl:34px;
+
+  --shadow-sm:0 1px 2px rgba(60,40,20,.06),0 8px 18px -10px rgba(60,40,20,.18);
+  --shadow:0 2px 6px rgba(60,40,20,.05),0 22px 44px -22px rgba(60,40,20,.32);
+  --shadow-lg:0 4px 12px rgba(60,40,20,.06),0 40px 80px -32px rgba(60,40,20,.42);
+  --shadow-tang:0 14px 28px -12px rgba(226,96,26,.6);
+
+  --font-display:"Baloo 2",ui-rounded,system-ui,sans-serif;
+  --font-body:"Nunito",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+
+  --wrap:1220px;
+  --gutter:20px;
+  --header-h:68px;
+  --section-y:clamp(72px,10vw,128px);
+
+  /* transitions.dev — motion tokens */
+  --duration-quick:150ms;
+  --duration-fast:250ms;
+  --duration-medium:350ms;
+  --duration-slow:400ms;
+  --duration-very-slow:500ms;
+  --ease-smooth-out:cubic-bezier(.22,1,.36,1);
+  --ease-bounce:cubic-bezier(.34,1.36,.64,1);
+  --ease-out:ease-out;
+  /* transitions.dev — tabs sliding */
+  --tabs-dur:250ms;
+  --tabs-ease:cubic-bezier(.22,1,.36,1);
+  /* transitions.dev — toast */
+  --toast-open:350ms;
+  --toast-close:250ms;
+  --toast-distance:16px;
+  --toast-blur:2px;
+  --toast-scale:.97;
+  --toast-ease:cubic-bezier(.22,1,.36,1);
+  /* transitions.dev — toggle */
+  --toggle-dur:300ms;
+}
+@media (min-width:640px){:root{--gutter:28px}}
+@media (min-width:1024px){:root{--gutter:40px;--header-h:76px}}
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 8px)}
+body{margin:0;min-height:100vh;font-family:var(--font-body);font-size:1rem;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+h1,h2,h3,p,ul,ol,figure,blockquote,fieldset{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;line-height:1;letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+[hidden]{display:none!important}
+::selection{background:var(--butter);color:var(--ink)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:fixed;left:16px;top:12px;z-index:300;transform:translateY(-200%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;transition:transform var(--duration-fast) var(--ease-smooth-out)}
+.skip-link:focus{transform:none}
+.wrap{width:min(100% - 2*var(--gutter), var(--wrap));margin-inline:auto}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.i-fill{fill:currentColor;stroke:none}
+.menu-open,.drawer-open{overflow:hidden}
+
+/* ---------- Botões ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:2px solid transparent;font-family:var(--font-display);font-weight:700;font-size:1.08rem;line-height:1;white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:transform var(--duration-fast) var(--ease-smooth-out),background-color var(--duration-fast),box-shadow var(--duration-fast),border-color var(--duration-fast)}
+.btn .i{width:20px;height:20px}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.97);transition-duration:var(--duration-quick)}
+.btn-tang{background:var(--tang);color:#fff;box-shadow:var(--shadow-tang)}
+.btn-tang:hover{background:var(--tang-600)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:#34345A}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line-2)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn-sm{min-height:44px;padding:0 18px;font-size:.98rem}
+.btn-block{width:100%}
+@media (max-width:359px){.btn{white-space:normal;text-align:center;line-height:1.15;padding:0 16px}}
+
+/* ---------- Faixa de corte de entrega ---------- */
+.topbar{background:var(--ink);color:#fff;font-size:.9rem;font-weight:700}
+.topbar .wrap{display:flex;align-items:center;justify-content:center;gap:10px;min-height:40px;text-align:center}
+.topbar .i{width:18px;height:18px;color:var(--butter)}
+.topbar b{color:var(--butter);font-variant-numeric:tabular-nums}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:0;z-index:90;height:var(--header-h);border-bottom:1px solid transparent;transition:background-color var(--duration-medium),border-color var(--duration-medium)}
+.site-header.is-scrolled,.menu-open .site-header{background:rgba(255,248,238,.92);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom-color:var(--line)}
+.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.brand-mark{width:40px;height:40px;flex:none;transition:transform var(--duration-slow) var(--ease-bounce)}
+.brand:hover .brand-mark{transform:rotate(-10deg) scale(1.06)}
+.brand-name{font-family:var(--font-display);font-weight:800;font-size:1.65rem;letter-spacing:-.03em;line-height:1}
+.nav-desktop{display:none}
+.header-actions{display:flex;align-items:center;gap:8px}
+.cart-btn{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line-2);font-family:var(--font-display);font-weight:700;font-size:1rem;transition:border-color var(--duration-fast),transform var(--duration-fast) var(--ease-smooth-out)}
+.cart-btn:hover{border-color:var(--ink);transform:translateY(-1px)}
+.cart-btn .i{width:20px;height:20px}
+.cart-btn-label{display:none}
+.count{min-width:22px;height:22px;padding:0 6px;border-radius:999px;display:inline-grid;place-items:center;background:var(--tang);color:#fff;font-family:var(--font-body);font-size:.75rem;font-weight:800}
+.count.bump{animation:bump var(--duration-very-slow) var(--ease-bounce)}
+@keyframes bump{35%{transform:scale(1.4)}}
+.menu-toggle{width:46px;height:46px;border-radius:50%;display:inline-grid;place-content:center;gap:5px;background:var(--ink);-webkit-tap-highlight-color:transparent}
+.menu-toggle span{display:block;width:18px;height:2px;border-radius:2px;background:#fff;transition:transform var(--duration-fast) var(--ease-smooth-out),opacity var(--duration-quick)}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (min-width:640px){.cart-btn-label{display:inline}}
+@media (min-width:1080px){
+  .nav-desktop{display:flex;gap:2px}
+  .nav-desktop a{position:relative;padding:10px 13px;font-family:var(--font-display);font-weight:700;font-size:1.04rem;color:var(--ink-2);transition:color var(--duration-fast)}
+  .nav-desktop a::after{content:"";position:absolute;left:13px;right:13px;bottom:5px;height:3px;border-radius:3px;background:var(--tang);transform:scaleX(0);transform-origin:left;transition:transform var(--duration-fast) var(--ease-smooth-out)}
+  .nav-desktop a:hover,.nav-desktop a.is-active{color:var(--ink)}
+  .nav-desktop a:hover::after,.nav-desktop a.is-active::after{transform:scaleX(1)}
+  .menu-toggle{display:none}
+}
+
+/* ---------- Menu mobile ---------- */
+.mobile-menu{position:fixed;inset:var(--header-h) 0 0 0;z-index:85;display:flex;flex-direction:column;gap:20px;padding:20px var(--gutter) calc(24px + env(safe-area-inset-bottom));overflow-y:auto;background:var(--bg);opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity var(--duration-fast),transform var(--duration-fast) var(--ease-smooth-out),visibility 0s linear var(--duration-fast)}
+.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none;transition:opacity var(--duration-slow),transform var(--duration-slow) var(--ease-smooth-out),visibility 0s}
+.mm-list{display:grid;gap:10px}
+.mm-list li{opacity:0;transform:translateY(10px);transition:opacity var(--duration-slow) var(--ease-smooth-out),transform var(--duration-slow) var(--ease-bounce)}
+.menu-open .mm-list li{opacity:1;transform:none;transition-delay:calc(60ms + var(--i,0) * 50ms)}
+.mm-list a{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow-sm)}
+.mm-ico{width:46px;height:46px;flex:none;border-radius:14px;display:grid;place-items:center;background:var(--c)}
+.mm-ico .i{width:22px;height:22px}
+.mm-list strong{display:block;font-family:var(--font-display);font-size:1.3rem;line-height:1.1}
+.mm-list small{display:block;color:var(--ink-3);font-size:.88rem}
+.mm-foot{margin-top:auto;display:grid;gap:10px}
+@media (min-width:1080px){.mobile-menu{display:none}}
+
+/* ---------- Comuns ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin-bottom:12px;font-family:var(--font-display);font-weight:700;font-size:1rem;color:var(--tang-ink)}
+.eyebrow .i{width:20px;height:20px}
+.section{padding-block:var(--section-y)}
+.section-head{max-width:700px;margin-bottom:clamp(28px,4vw,44px)}
+.section h2{font-size:clamp(2.3rem,1.5rem + 3.2vw,3.6rem)}
+.section-sub{margin-top:14px;font-size:1.08rem;color:var(--ink-2)}
+.status{display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow-sm);font-size:.88rem;font-weight:700;color:var(--ink-2);line-height:1.2}
+.dot{position:relative;width:9px;height:9px;flex:none;border-radius:50%;background:#A8A8BC}
+[data-state="open"] .dot{background:#18A558}
+[data-state="soon"] .dot{background:#E3A008}
+[data-state="open"] .dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#18A558;animation:ping 2.2s var(--ease-smooth-out) 4}
+@keyframes ping{0%{transform:scale(1);opacity:.6}80%,100%{transform:scale(2.8);opacity:0}}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(24px,4vw,44px) 0 clamp(56px,8vw,96px)}
+.hero-grid{display:grid;gap:48px;align-items:center}
+.hero h1{margin-top:18px;font-size:clamp(3rem,1.7rem + 5.4vw,5.6rem);line-height:.92;letter-spacing:-.035em}
+.hero h1 .accent{color:var(--tang);position:relative;display:inline-block;white-space:nowrap;isolation:isolate}
+.hero h1 .accent svg{position:absolute;left:0;right:0;bottom:-.08em;width:100%;height:.26em;color:var(--butter);z-index:-1}
+.hero .lead{margin-top:22px;font-size:clamp(1.06rem,1rem + .4vw,1.22rem);color:var(--ink-2);max-width:32em}
+.hero-ctas{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+.hero-ctas .btn{flex:1 1 220px}
+.facts{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:520px}
+.facts li{display:grid;gap:4px;padding:12px;border-radius:16px;background:var(--surface);box-shadow:var(--shadow-sm)}
+.facts strong{font-family:var(--font-display);font-size:1.25rem;line-height:1.05}
+.facts span{font-size:.8rem;color:var(--ink-3);line-height:1.3}
+.collage{position:relative;isolation:isolate;width:100%;max-width:540px;margin-inline:auto;aspect-ratio:1/1.02}
+.collage::before{content:"";position:absolute;inset:6% 2% 2% 8%;z-index:-1;border-radius:50% 46% 54% 44% / 46% 54% 46% 54%;background:var(--butter)}
+.c-main{position:absolute;left:0;top:4%;width:74%;aspect-ratio:4/4.6;border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-lg);background:var(--tang)}
+.c-side{position:absolute;right:0;bottom:2%;width:46%;aspect-ratio:1;border-radius:28px;overflow:hidden;border:6px solid var(--bg);box-shadow:var(--shadow);transform:rotate(5deg);background:var(--sky)}
+.c-main img,.c-side img{width:100%;height:100%;object-fit:cover}
+.c-badge{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:16px;background:var(--surface);box-shadow:var(--shadow);font-size:.85rem;line-height:1.25;color:var(--ink-2)}
+.c-badge strong{display:block;font-family:var(--font-display);font-size:1.1rem;color:var(--ink)}
+.c-badge .ico{width:38px;height:38px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--c)}
+.c-rate{right:2%;top:8%}
+.c-truck{left:-2%;bottom:12%}
+@media (min-width:1024px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:64px;min-height:calc(100svh - var(--header-h) - 150px)}.hero-ctas .btn{flex:0 0 auto}.c-rate{right:-4%}.c-truck{left:-8%}}
+
+/* ---------- Faixa de benefícios ---------- */
+.ribbon{background:var(--tang);color:#fff;overflow:hidden}
+.ribbon-track{display:flex;width:max-content;animation:slide 36s linear infinite}
+.ribbon:hover .ribbon-track{animation-play-state:paused}
+.ribbon ul{display:flex;flex:none}
+.ribbon li{display:inline-flex;align-items:center;gap:12px;padding:16px 20px;font-family:var(--font-display);font-weight:700;font-size:clamp(1.05rem,.95rem + .6vw,1.4rem);white-space:nowrap}
+.ribbon li svg{width:22px;height:22px;color:var(--butter)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- Loja ---------- */
+.shop-tools{display:grid;gap:14px;margin-bottom:26px}
+.species{display:inline-flex;gap:8px;flex-wrap:wrap}
+.sp{position:relative;cursor:pointer}@media (max-width:479px){.sp.sp > span{padding:0 13px;min-height:44px;font-size:1rem;gap:6px}}
+.sp input{position:absolute;opacity:0;width:1px;height:1px}
+.sp > span{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow-sm);font-family:var(--font-display);font-weight:700;font-size:1.05rem;transition:background-color var(--duration-fast),color var(--duration-fast),transform var(--duration-fast) var(--ease-bounce)}
+.sp > span:hover{transform:translateY(-2px)}
+.sp input:checked + span{background:var(--ink);color:#fff}
+.sp input:focus-visible + span{outline:3px solid var(--sky);outline-offset:2px}
+.sp .emoji{font-size:1.2rem}
+.tabs-scroller{margin:0 calc(-1 * var(--gutter));padding:2px var(--gutter);overflow-x:auto;scrollbar-width:none}
+.tabs-scroller::-webkit-scrollbar{display:none}
+/* transitions.dev: tabs sliding */
+.t-tabs{position:relative;display:inline-flex;align-items:center;gap:3px;padding:4px;border-radius:48px;background:var(--bg-2)}
+.t-tab{position:relative;z-index:1;height:44px;padding:0 18px;border-radius:48px;font-family:var(--font-display);font-weight:700;font-size:1rem;color:var(--ink-3);white-space:nowrap;transition:color var(--tabs-dur) var(--tabs-ease)}
+.t-tab:not([aria-selected="true"]):hover{color:var(--ink)}
+.t-tab[aria-selected="true"]{color:#fff}
+.t-tabs-pill{position:absolute;top:4px;left:0;height:44px;width:0;border-radius:48px;background:var(--tang);box-shadow:0 8px 16px -8px rgba(226,96,26,.7);transform:translateX(0);transition:transform var(--tabs-dur) var(--tabs-ease),width var(--tabs-dur) var(--tabs-ease);pointer-events:none}
+@media (prefers-reduced-motion:reduce){.t-tabs-pill,.t-tab{transition:none!important}}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.prod{position:relative;display:flex;flex-direction:column;border-radius:var(--radius-lg);overflow:hidden;background:var(--surface);box-shadow:var(--shadow-sm);transition:transform var(--duration-fast) var(--ease-smooth-out),box-shadow var(--duration-fast)}
+.prod:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.prod.is-new{animation:pop-in var(--duration-very-slow) var(--ease-smooth-out) both;animation-delay:var(--pd,0ms)}
+@keyframes pop-in{from{opacity:0;transform:translateY(14px)}}
+.prod-photo{position:relative;aspect-ratio:1;overflow:hidden;background:var(--bg-2)}
+.prod-photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease-smooth-out)}
+.prod:hover .prod-photo img{transform:scale(1.04)}
+.badges{position:absolute;top:10px;left:10px;right:10px;display:flex;flex-wrap:wrap;gap:6px}
+.badge{padding:4px 10px;border-radius:999px;background:var(--b,var(--surface));font-family:var(--font-display);font-weight:700;font-size:.78rem;line-height:1.5;box-shadow:0 4px 10px -6px rgba(0,0,0,.4)}
+.prod-body{display:flex;flex-direction:column;gap:6px;padding:14px 14px 16px;flex:1}
+.prod-for{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.prod-name{font-family:var(--font-display);font-weight:800;font-size:1.12rem;line-height:1.1}
+.prod-desc{font-size:.85rem;color:var(--ink-2);line-height:1.4}
+.vars{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.var{position:relative;cursor:pointer}
+.var input{position:absolute;opacity:0;width:1px;height:1px}
+.var span{display:inline-grid;place-items:center;min-width:44px;min-height:36px;padding:0 10px;border-radius:10px;border:1.5px solid var(--line-2);font-weight:800;font-size:.84rem;transition:border-color var(--duration-fast),background-color var(--duration-fast),color var(--duration-fast)}
+.var input:checked + span{border-color:var(--ink);background:var(--ink);color:#fff}
+.var input:focus-visible + span{outline:3px solid var(--sky);outline-offset:2px}
+.prod-foot{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.price{font-family:var(--font-display);font-weight:800;font-size:1.35rem;line-height:1;font-variant-numeric:tabular-nums}
+.price small{display:block;font-family:var(--font-body);font-size:.72rem;font-weight:700;color:var(--leaf-ink);margin-top:3px}
+/* transitions.dev: number subtle change */
+.price.is-changing{animation:num-change var(--duration-fast) ease-in-out}
+@keyframes num-change{0%{opacity:.3;filter:blur(2px);transform:translateY(3px)}100%{opacity:1;filter:none;transform:none}}
+.add{display:inline-grid;place-items:center;width:46px;height:46px;flex:none;border-radius:50%;background:var(--tang);color:#fff;box-shadow:var(--shadow-tang);transition:transform var(--duration-fast) var(--ease-bounce),background-color var(--duration-fast)}
+.add:hover{background:var(--tang-600);transform:scale(1.06)}
+.add:active{transform:scale(.92)}
+.add.is-added{background:var(--leaf)}
+/* transitions.dev: icon swap */
+.ico-slot{position:relative;width:22px;height:22px}
+.ico-slot .i{position:absolute;inset:0;width:22px;height:22px;transition:opacity var(--duration-fast) ease-in-out,transform var(--duration-fast) ease-in-out,filter var(--duration-fast) ease-in-out}
+.ico-check{opacity:0;transform:scale(.25);filter:blur(2px)}
+.is-added .ico-plus{opacity:0;transform:scale(.25);filter:blur(2px)}
+.is-added .ico-check{opacity:1;transform:none;filter:none}
+.shop-empty{grid-column:1 / -1;padding:28px;border-radius:var(--radius-lg);background:var(--surface);text-align:center;color:var(--ink-2)}
+.shop-help{margin-top:28px;display:grid;gap:16px;align-items:center;padding:22px;border-radius:var(--radius-lg);background:var(--leaf-50)}
+.shop-help strong{display:block;font-family:var(--font-display);font-size:1.3rem;color:var(--leaf-ink);line-height:1.15}
+.shop-help p{margin-top:4px;color:var(--ink-2)}
+@media (min-width:760px){.products{grid-template-columns:repeat(3,1fr);gap:20px}.prod-body{padding:18px 18px 20px}.prod-name{font-size:1.25rem}.prod-desc{font-size:.92rem}.shop-help{grid-template-columns:1fr auto;padding:26px 30px}}
+@media (min-width:1100px){.products{grid-template-columns:repeat(4,1fr);gap:22px}}
+
+/* ---------- Assinatura ---------- */
+.sub{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.sub::before{content:"";position:absolute;width:620px;height:620px;right:-220px;top:-240px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,122,47,.35),transparent);pointer-events:none}
+.sub .eyebrow{color:var(--butter)}
+.sub h2{color:#fff}
+.sub .section-sub{color:rgba(255,255,255,.78)}
+.sub-grid{position:relative;display:grid;gap:36px;align-items:center}
+.sub-steps{margin-top:26px;display:grid;gap:14px}
+.sub-steps li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start}
+.sub-steps .n{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:var(--butter);color:var(--ink);font-family:var(--font-display);font-weight:800;font-size:1.15rem}
+.sub-steps strong{display:block;font-family:var(--font-display);font-size:1.2rem;line-height:1.2}
+.sub-steps span{display:block;color:rgba(255,255,255,.75);font-size:.95rem}
+.sub-card{position:relative;padding:22px;border-radius:var(--radius-xl);background:var(--surface);color:var(--ink);box-shadow:var(--shadow-lg)}
+.sub-card .row{display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.sub-card img{width:72px;height:72px;border-radius:16px;object-fit:cover}
+.sub-card .row strong{display:block;font-family:var(--font-display);font-size:1.15rem;line-height:1.15}
+.sub-card .row small{display:block;color:var(--ink-3);font-size:.85rem}
+.sub-calc{margin-top:16px;display:grid;gap:10px}
+.sub-calc div{display:flex;justify-content:space-between;gap:12px;font-size:.98rem}
+.sub-calc .save{color:var(--leaf-ink);font-weight:800}
+.sub-calc .total{padding-top:10px;border-top:1px dashed var(--line-2);font-family:var(--font-display);font-size:1.35rem;font-weight:800}
+.sub-card .btn{margin-top:18px}
+.sub-note{margin-top:10px;font-size:.82rem;color:var(--ink-3);text-align:center}
+@media (min-width:1024px){.sub-grid{grid-template-columns:1.1fr .9fr;gap:80px}.sub-card{padding:30px}}
+
+/* ---------- Banho & tosa ---------- */
+.spa-grid{display:grid;gap:32px;align-items:start}
+.spa-photos{position:relative;aspect-ratio:1/1.05;max-width:520px;width:100%;margin-inline:auto}
+.spa-photos .p1{position:absolute;left:0;top:0;width:78%;aspect-ratio:4/5;border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-lg)}
+.spa-photos .p2{position:absolute;right:0;bottom:0;width:48%;aspect-ratio:1;border-radius:26px;overflow:hidden;border:6px solid var(--bg);box-shadow:var(--shadow);transform:rotate(-4deg)}
+.spa-photos img{width:100%;height:100%;object-fit:cover}
+.spa-card{padding:22px;border-radius:var(--radius-xl);background:var(--surface);box-shadow:var(--shadow)}
+.spa-card h3{font-size:1.6rem}
+.spa-field{margin-top:18px}
+.spa-field > p,.spa-field legend{display:block;padding:0;margin-bottom:10px;font-family:var(--font-display);font-weight:700;font-size:1.05rem}
+fieldset{border:0;padding:0;min-width:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{position:relative;cursor:pointer}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:grid;gap:1px;min-height:48px;align-content:center;padding:6px 14px;border-radius:14px;border:1.5px solid var(--line-2);background:var(--bg);font-weight:800;font-size:.92rem;line-height:1.2;transition:border-color var(--duration-fast),background-color var(--duration-fast),color var(--duration-fast)}
+.opt span small{font-weight:600;font-size:.76rem;color:var(--ink-3)}
+.opt input:checked + span{border-color:var(--tang);background:var(--tang-50);color:var(--tang-ink)}
+.opt input:checked + span small{color:var(--tang-ink)}
+.opt input:focus-visible + span{outline:3px solid var(--sky);outline-offset:2px}
+.opt input:disabled + span{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.spa-price{margin-top:20px;display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:16px 18px;border-radius:16px;background:var(--butter-50)}
+.spa-price span{font-weight:700;color:var(--ink-2)}
+.spa-price strong{font-family:var(--font-display);font-size:1.8rem;font-weight:800;line-height:1}
+.spa-card .btn{margin-top:16px}
+.spa-incl{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.86rem;color:var(--ink-3)}
+.spa-incl li{display:inline-flex;align-items:center;gap:6px}
+.spa-incl .i{width:16px;height:16px;color:var(--leaf)}
+@media (min-width:640px){.spa-card{padding:30px}}
+@media (min-width:1024px){.spa-grid{grid-template-columns:.95fr 1.05fr;gap:72px;align-items:center}}
+
+/* ---------- Depoimentos ---------- */
+.reviews{background:var(--bg-2)}
+.rev-head{display:grid;gap:20px;align-items:end;margin-bottom:clamp(28px,4vw,44px)}
+.rev-head .section-head{margin-bottom:0}
+.score{justify-self:start;display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow-sm)}
+.score strong{font-family:var(--font-display);font-size:2.6rem;font-weight:800;line-height:1}
+.score small{display:block;color:var(--ink-3);font-size:.86rem;font-weight:600}
+.stars{display:flex;gap:2px;color:#F2A20C}
+.stars .i{width:15px;height:15px}
+.rev-grid{display:grid;gap:18px}
+.rev{display:flex;flex-direction:column;gap:14px;padding:24px;border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--shadow-sm);transition:transform var(--duration-fast) var(--ease-smooth-out),box-shadow var(--duration-fast)}
+.rev:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rev blockquote p{font-size:1.03rem;line-height:1.6}
+.rev figcaption{margin-top:auto;display:flex;align-items:center;gap:12px}
+.pet-ph{position:relative;width:56px;height:56px;flex:none}
+.pet-ph img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.pet-ph span{position:absolute;right:-4px;bottom:-4px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--butter);border:2px solid var(--surface);font-size:.7rem}
+.rev figcaption strong{display:block;font-family:var(--font-display);font-size:1.1rem;line-height:1.1}
+.rev figcaption small{display:block;color:var(--ink-3);font-size:.86rem}
+.rev--tang{background:var(--tang);color:#fff}
+.rev--tang figcaption small{color:rgba(255,255,255,.85)}
+.rev--tang .stars{color:var(--butter)}
+@media (min-width:900px){.rev-head{grid-template-columns:1fr auto}.rev-grid{grid-template-columns:repeat(3,1fr);gap:24px}}
+
+/* ---------- Loja física / mapa ---------- */
+.visit-grid{display:grid;gap:20px}
+.map-card{position:relative;border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow);background:#EAF6E3}
+.map-card svg{width:100%;height:clamp(280px,64vw,460px)}
+.map-card text{font-family:var(--font-body)}
+.store-card{padding:22px;border-radius:var(--radius-xl);background:var(--surface);box-shadow:var(--shadow-sm)}
+.store-ph{border-radius:20px;overflow:hidden;aspect-ratio:16/9;margin-bottom:16px}
+.store-ph img{width:100%;height:100%;object-fit:cover}
+.s-row{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.s-row .ico{width:42px;height:42px;flex:none;border-radius:14px;display:grid;place-items:center;background:var(--c)}
+.s-row strong{display:block;font-family:var(--font-display);font-size:1.12rem;line-height:1.2}
+.s-row span{display:block;color:var(--ink-2);font-size:.92rem}
+.hours{margin-top:12px}
+.hours-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.hours-top strong{font-family:var(--font-display);font-size:1.25rem}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:8px 12px;border-radius:12px;font-weight:600;color:var(--ink-2)}
+.hours li.is-today{background:var(--butter-50);color:var(--ink);font-weight:800}
+.today-tag{margin-left:8px;padding:2px 8px;border-radius:999px;background:var(--ink);color:var(--butter);font-style:normal;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;vertical-align:2px}
+.s-actions{margin-top:16px;display:grid;gap:10px}
+@media (min-width:640px){.store-card{padding:28px}.s-actions{grid-template-columns:1fr 1fr}}
+@media (min-width:1024px){.visit-grid{grid-template-columns:1.15fr .85fr;gap:24px;align-items:stretch}.map-card svg{height:100%;min-height:560px}}
+
+/* ---------- Rodapé ---------- */
+.site-footer{background:var(--ink);color:rgba(255,255,255,.75);padding:clamp(56px,8vw,84px) 0 calc(32px + 80px)}
+.site-footer .brand-name{color:#fff}
+.footer-grid{display:grid;gap:34px}
+.footer-about{margin-top:14px;max-width:30em}
+.site-footer h3{font-family:var(--font-display);font-size:1.15rem;color:var(--butter);margin-bottom:12px}
+.footer-links{display:grid;gap:2px}
+.footer-links a{display:inline-block;padding:6px 0;transition:color var(--duration-fast)}
+.footer-links a:hover{color:#fff}
+.pay{display:flex;flex-wrap:wrap;gap:8px}
+.pay span{padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-weight:700;font-size:.85rem;color:#fff}
+.footer-bottom{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;font-size:.9rem}
+.credit a{color:#fff;font-weight:800;background:linear-gradient(var(--butter),var(--butter)) 0 100%/0 2px no-repeat;padding-bottom:2px;transition:background-size var(--duration-fast) var(--ease-smooth-out)}
+.credit a:hover{background-size:100% 2px}
+@media (min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+@media (min-width:1024px){.footer-grid{grid-template-columns:1.6fr 1fr 1fr 1.2fr}.site-footer{padding-bottom:44px}}
+
+/* ---------- WhatsApp flutuante ---------- */
+.wa-fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:70;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--wa);color:#fff;box-shadow:0 14px 30px -10px rgba(23,163,74,.65),0 2px 6px rgba(0,0,0,.12);transition:transform var(--duration-fast) var(--ease-smooth-out),background-color var(--duration-fast),opacity var(--duration-fast),visibility 0s}
+.wa-fab::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%;background:var(--wa);animation:ping 2.6s var(--ease-smooth-out) 1.5s 4}
+.wa-fab:hover{transform:translateY(-3px) scale(1.04);background:var(--wa-600)}
+.wa-fab .i{width:30px;height:30px}
+.wa-label{position:absolute;right:calc(100% + 12px);top:50%;transform:translate(6px,-50%);opacity:0;pointer-events:none;white-space:nowrap;padding:9px 12px;border-radius:12px;background:var(--ink);color:#fff;font-size:.88rem;font-weight:800;transition:opacity var(--duration-fast) var(--ease-out),transform var(--duration-fast) var(--ease-out)}
+@media (hover:hover){.wa-fab:hover .wa-label,.wa-fab:focus-visible .wa-label{opacity:1;transform:translate(0,-50%)}}
+.menu-open .wa-fab{opacity:0;visibility:hidden;transform:scale(.8);transition:opacity var(--duration-fast),transform var(--duration-fast),visibility 0s linear var(--duration-fast)}
+
+/* ---------- Barra da sacola ---------- */
+.cart-bar{position:fixed;left:max(16px,env(safe-area-inset-left));right:92px;bottom:max(16px,env(safe-area-inset-bottom));z-index:68;min-height:60px;display:flex;align-items:center;gap:12px;padding:6px 18px 6px 8px;border-radius:999px;background:var(--ink);color:#fff;text-align:left;box-shadow:0 18px 40px -16px rgba(34,34,59,.7);transform:translateY(calc(100% + 40px));transition:transform var(--duration-slow) var(--ease-smooth-out)}
+.cart-bar.is-visible{transform:none}
+.menu-open .cart-bar{transform:translateY(calc(100% + 40px))}
+.cb-ico{position:relative;width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12)}
+.cb-ico .count{position:absolute;top:-4px;right:-4px;background:var(--butter);color:var(--ink)}
+.cb-text{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.cb-text strong{font-family:var(--font-display);font-size:1.02rem}
+.cb-text small{font-size:.76rem;color:rgba(255,255,255,.75);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cb-total{margin-left:auto;font-family:var(--font-display);font-weight:800;font-size:1.15rem;white-space:nowrap}
+@media (min-width:640px){.cart-bar{left:auto;right:96px;width:380px}}
+
+/* ---------- Gaveta da sacola ---------- */
+.backdrop{position:fixed;inset:0;z-index:180;background:rgba(34,34,59,.5);opacity:0;visibility:hidden;transition:opacity var(--duration-medium),visibility 0s linear var(--duration-medium)}
+.drawer-open .backdrop{opacity:1;visibility:visible;transition:opacity var(--duration-slow),visibility 0s}
+.drawer{position:fixed;z-index:190;left:0;right:0;bottom:0;max-height:min(94dvh,860px);display:flex;flex-direction:column;background:var(--bg);border-radius:28px 28px 0 0;box-shadow:0 -20px 60px -20px rgba(34,34,59,.5);transform:translateY(105%);visibility:hidden;transition:transform var(--duration-medium) var(--ease-smooth-out),visibility 0s linear var(--duration-medium)}
+.drawer::before{content:"";position:absolute;top:8px;left:50%;width:44px;height:5px;margin-left:-22px;border-radius:5px;background:var(--line-2)}
+.drawer-open .drawer{transform:none;visibility:visible;transition:transform var(--duration-slow) var(--ease-smooth-out),visibility 0s}
+.d-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:24px 20px 10px}
+.d-head h2{font-size:1.8rem}
+.icon-btn{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--surface);box-shadow:var(--shadow-sm)}
+.d-body{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:4px 20px 20px}
+.ship{padding:14px 16px;border-radius:16px;background:var(--surface);box-shadow:var(--shadow-sm)}
+.ship p{font-size:.92rem;font-weight:700}
+.ship p b{color:var(--tang-ink)}
+.ship.is-free p{color:var(--leaf-ink)}
+.ship-track{margin-top:10px;height:10px;border-radius:999px;background:var(--bg-2);overflow:hidden}
+.ship-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--butter),var(--tang));transition:width var(--duration-slow) var(--ease-smooth-out)}
+.ship.is-free .ship-fill{background:var(--leaf)}
+.c-list{margin-top:14px;display:grid;gap:10px}
+.c-item{display:grid;grid-template-columns:60px 1fr;gap:12px;padding:10px;border-radius:18px;background:var(--surface);box-shadow:var(--shadow-sm)}
+.c-item img{width:60px;height:60px;border-radius:14px;object-fit:cover}
+.c-top{display:flex;justify-content:space-between;gap:10px}
+.c-name{font-family:var(--font-display);font-weight:800;font-size:1.02rem;line-height:1.15}
+.c-var{font-size:.8rem;color:var(--ink-3);font-weight:700}
+.c-price{font-family:var(--font-display);font-weight:800;white-space:nowrap}
+.c-price s{display:block;font-family:var(--font-body);font-size:.75rem;font-weight:600;color:var(--ink-3);text-align:right}
+.c-bottom{margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.qty{display:flex;align-items:center;gap:2px;padding:2px;border-radius:999px;background:var(--bg)}
+.qty button{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;transition:background-color var(--duration-fast)}
+.qty button:hover{background:var(--bg-2)}
+.qty .i{width:16px;height:16px}
+.qty output{min-width:22px;text-align:center;font-weight:800}
+/* transitions.dev: toggle */
+.toggle{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:.8rem;font-weight:800;color:var(--leaf-ink)}
+.toggle input{position:absolute;opacity:0;width:1px;height:1px}
+.t-track{position:relative;width:40px;height:24px;flex:none;border-radius:999px;background:var(--line-2);transition:background-color var(--toggle-dur)}
+.t-thumb{position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform var(--toggle-dur) cubic-bezier(.34,1.56,.64,1)}
+.toggle input:checked + .t-track{background:var(--leaf)}
+.toggle input:checked + .t-track .t-thumb{transform:translateX(16px)}
+.toggle input:focus-visible + .t-track{outline:3px solid var(--sky);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.t-track,.t-thumb{transition:none!important}}
+.c-empty{display:grid;justify-items:center;gap:10px;padding:28px 8px;text-align:center;color:var(--ink-2)}
+.c-empty .em{font-size:3rem;line-height:1}
+.c-empty strong{font-family:var(--font-display);font-size:1.4rem;color:var(--ink)}
+.order{margin-top:18px;display:grid;gap:16px}
+.field label,.field legend{display:block;margin-bottom:8px;padding:0;font-family:var(--font-display);font-weight:700;font-size:1.02rem}
+.field .opt-t{font-family:var(--font-body);font-weight:600;font-size:.85rem;color:var(--ink-3)}
+.field input[type="text"],.field textarea{width:100%;min-height:50px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line-2);background:var(--surface);font-size:1rem;transition:border-color var(--duration-fast),box-shadow var(--duration-fast)}
+.field textarea{min-height:72px;resize:vertical}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--tang);box-shadow:0 0 0 4px rgba(255,122,47,.18)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.err{display:none;margin-top:6px;font-size:.85rem;font-weight:800;color:var(--danger)}
+.field.is-invalid input{border-color:var(--danger)}
+.field.is-invalid .err{display:block}
+/* transitions.dev: error state shake */
+.is-shaking{animation:shake 400ms cubic-bezier(.36,.07,.19,.97)}
+@keyframes shake{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(4px)}30%,50%,70%{transform:translateX(-6px)}40%,60%{transform:translateX(6px)}}
+.d-foot{padding:14px 20px calc(16px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--line)}
+.sum{display:grid;gap:4px;margin-bottom:12px;font-size:.92rem}
+.sum div{display:flex;justify-content:space-between;gap:12px}
+.sum .disc{color:var(--leaf-ink);font-weight:800}
+.sum .tot{margin-top:4px;font-family:var(--font-display);font-size:1.45rem;font-weight:800}
+@media (min-width:760px){
+  .drawer{left:auto;top:12px;right:12px;bottom:12px;width:460px;max-height:none;border-radius:28px;opacity:0;transform:translateX(10px) scale(.98);transform-origin:right center;transition:transform var(--duration-medium) var(--ease-smooth-out),opacity var(--duration-medium),visibility 0s linear var(--duration-medium)}
+  .drawer-open .drawer{opacity:1;transition:transform var(--duration-slow) var(--ease-smooth-out),opacity var(--duration-slow),visibility 0s}
+  .drawer::before{display:none}
+  .d-foot{border-radius:0 0 28px 28px}
+}
+
+/* ---------- Toast (transitions.dev) ---------- */
+.toast-region{position:fixed;left:0;right:0;bottom:92px;z-index:150;display:flex;justify-content:center;padding:0 16px;pointer-events:none}
+.t-toast{opacity:0;transform:translateY(var(--toast-distance)) scale(var(--toast-scale));filter:blur(var(--toast-blur));transition:opacity var(--toast-close) var(--toast-ease),transform var(--toast-close) var(--toast-ease),filter var(--toast-close) var(--toast-ease)}
+.t-toast.is-open{opacity:1;transform:none;filter:none;transition:opacity var(--toast-open) var(--toast-ease),transform var(--toast-open) var(--toast-ease),filter var(--toast-open) var(--toast-ease)}
+@media (prefers-reduced-motion:reduce){.t-toast{transition:none!important}}
+.toast{display:inline-flex;align-items:center;gap:10px;max-width:100%;padding:10px 18px 10px 10px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow-lg);font-weight:800;font-size:.92rem}
+.tick{width:30px;height:30px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--leaf);color:#fff}
+.tick .i{width:16px;height:16px;stroke-width:2.6}
+
+/* ---------- Entrada e revelação ---------- */
+.js [data-enter]{animation:enter .9s var(--ease-smooth-out) both;animation-delay:calc(var(--i,0) * 90ms + 80ms)}
+@keyframes enter{from{opacity:0;transform:translateY(18px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.js [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease-smooth-out),transform .8s var(--ease-smooth-out);transition-delay:var(--d,0ms)}
+.js [data-reveal].is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0ms!important}
+  .ribbon-track{animation:none!important}
+  .js [data-reveal]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></symbol>
+  <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="7" cy="8" r="2.2"/><circle cx="17" cy="8" r="2.2"/><circle cx="4" cy="13" r="1.9"/><circle cx="20" cy="13" r="1.9"/><path d="M12 12c-3 0-5.3 3.4-5.3 5.4 0 1.6 1.3 2.4 2.7 2.4s1.6-.7 2.6-.7 1.3.7 2.6.7 2.7-.8 2.7-2.4c0-2-2.3-5.4-5.3-5.4Z"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path d="M3 11 22 2l-9 19-2-8-8-2z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4M2 7h20"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#FF7A2F"/><circle cx="13.5" cy="14.5" r="3.2" fill="#fff"/><circle cx="26.5" cy="14.5" r="3.2" fill="#fff"/><circle cx="9" cy="21.5" r="2.7" fill="#fff"/><circle cx="31" cy="21.5" r="2.7" fill="#fff"/><path d="M20 20.5c-4.4 0-7.6 4.8-7.6 7.6 0 2.3 1.9 3.4 3.8 3.4s2.3-.9 3.8-.9 1.9.9 3.8.9 3.8-1.1 3.8-3.4c0-2.8-3.2-7.6-7.6-7.6Z" fill="#fff"/><path d="M15.5 27.6h-5M15.5 29.4l-4.2 1.4M24.5 27.6h5M24.5 29.4l4.2 1.4" stroke="#22223B" stroke-width="1.3" stroke-linecap="round"/></symbol>
+</svg>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="topbar" role="note">
+  <div class="wrap"><svg class="i" aria-hidden="true"><use href="#i-truck"/></svg><span data-cutoff>Entrega no mesmo dia em Indaiatuba para pedidos até 15h</span></div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#inicio" class="brand" aria-label="Bigodim Pet Shop, voltar ao início">
+      <svg class="brand-mark" aria-hidden="true"><use href="#i-mark"/></svg>
+      <span class="brand-name">bigodim</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Seções do site">
+      <a href="#loja">Loja</a>
+      <a href="#assinatura">Assinatura</a>
+      <a href="#banho">Banho &amp; tosa</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#visite">Visite</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" type="button" data-open-cart aria-label="Abrir sacola"><svg class="i" aria-hidden="true"><use href="#i-bag"/></svg><span class="cart-btn-label">Sacola</span><span class="count" data-count>0</span></button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="menu-mobile" aria-label="Menu" inert>
+  <ul class="mm-list">
+    <li style="--i:0"><a href="#loja"><span class="mm-ico" style="--c:var(--tang-50)" aria-hidden="true"><svg class="i"><use href="#i-bag"/></svg></span><span><strong>Loja</strong><small>Ração, petisco, brinquedo e cama</small></span></a></li>
+    <li style="--i:1"><a href="#assinatura"><span class="mm-ico" style="--c:var(--leaf-50)" aria-hidden="true"><svg class="i"><use href="#i-repeat"/></svg></span><span><strong>Assinatura</strong><small>Ração todo mês com 5% off</small></span></a></li>
+    <li style="--i:2"><a href="#banho"><span class="mm-ico" style="--c:var(--sky-50)" aria-hidden="true"><svg class="i"><use href="#i-scissors"/></svg></span><span><strong>Banho &amp; tosa</strong><small>Com busca e entrega em casa</small></span></a></li>
+    <li style="--i:3"><a href="#avaliacoes"><span class="mm-ico" style="--c:var(--butter-50)" aria-hidden="true"><svg class="i"><use href="#i-star"/></svg></span><span><strong>Avaliações</strong><small>4,9 de 1.200 tutores</small></span></a></li>
+    <li style="--i:4"><a href="#visite"><span class="mm-ico" style="--c:var(--rose-50)" aria-hidden="true"><svg class="i"><use href="#i-pin"/></svg></span><span><strong>Visite a loja</strong><small>Seu pet pode entrar</small></span></a></li>
+  </ul>
+  <div class="mm-foot">
+    <p class="status" data-status data-state="closed"><span class="dot" aria-hidden="true"></span><span data-status-text>Todos os dias</span></p>
+    <a class="btn btn-tang btn-block" href="https://wa.me/5519992862210" data-wa><svg class="i i-fill" aria-hidden="true"><use href="#i-wa"/></svg>Comprar pelo WhatsApp</a>
+  </div>
+</nav>
+
+<main id="conteudo">
+
+  <!-- HERO -->
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="status" data-status data-state="closed" data-enter style="--i:0"><span class="dot" aria-hidden="true"></span><span data-status-text>Aberto todos os dias</span></p>
+        <h1 id="hero-title" data-enter style="--i:1">Ração acabou? Chega <span class="accent">hoje<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14C50 4 120 3 197 11" stroke="currentColor" stroke-width="12" fill="none" stroke-linecap="round"/></svg></span> na sua porta.</h1>
+        <p class="lead" data-enter style="--i:2">Pet shop de bairro no Centro de Indaiatuba. Ração, petisco, brinquedo e caminha com entrega no mesmo dia, e um atendimento que chama o seu pet pelo nome.</p>
+        <div class="hero-ctas" data-enter style="--i:3">
+          <a class="btn btn-tang" href="#loja"><svg class="i" aria-hidden="true"><use href="#i-bag"/></svg>Montar meu pedido</a>
+          <a class="btn btn-ghost" href="https://wa.me/5519992862210" data-wa><svg class="i i-fill" aria-hidden="true" style="color:#17A34A"><use href="#i-wa"/></svg>Comprar pelo WhatsApp</a>
+        </div>
+        <ul class="facts" data-enter style="--i:4">
+          <li><strong>até 3h</strong><span>para entregar no Centro</span></li>
+          <li><strong>R$ 150</strong><span>e o frete fica por nossa conta</span></li>
+          <li><strong>5% off</strong><span>na ração por assinatura</span></li>
+        </ul>
+      </div>
+      <div class="collage" data-enter style="--i:2">
+        <div class="c-main"><img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=800&q=78" srcset="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=520&q=78 520w, https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=800&q=78 800w" sizes="(min-width: 1024px) 400px, 72vw" alt="Filhote de corgi de orelhas grandes sobre um fundo laranja" width="800" height="920" fetchpriority="high" decoding="async"></div>
+        <div class="c-side"><img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=500&q=75" alt="Gato de pelo longo levantando a pata sobre fundo azul" width="500" height="500" decoding="async"></div>
+        <div class="c-badge c-rate"><span class="ico" style="--c:var(--butter-50)" aria-hidden="true"><svg class="i i-fill" style="color:#F2A20C"><use href="#i-star"/></svg></span><span><strong>4,9 de 5</strong>1.200 tutores</span></div>
+        <div class="c-badge c-truck"><span class="ico" style="--c:var(--leaf-50)" aria-hidden="true"><svg class="i" style="color:#1E7A53"><use href="#i-truck"/></svg></span><span><strong>Entrega hoje</strong>Pedido até 15h</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ribbon" aria-hidden="true">
+    <div class="ribbon-track">
+      <ul><li><svg viewBox="0 0 24 24"><use href="#i-paw" fill="currentColor"/></svg>Entrega no mesmo dia</li><li><svg viewBox="0 0 24 24"><use href="#i-paw" fill="currentColor"/></svg>Plaquinha gravada na hora</li><li><svg viewBox="0 0 24 24"><use href="#i-paw" fill="currentColor"/></svg>Mais de 40 marcas de ração</li><li><svg viewBox="0 0 24 24"><use href="#i-paw" fill="currentColor"/></svg>Banho com busca em casa</li><li><svg viewBox="0 0 24 24"><use href="#i-paw" fill="currentColor"/></svg>Pet pode entrar na loja</li></ul>
+      <ul><li><svg viewBox="0 0 24 24"><use href="#i-paw" fill="currentColor"/></svg>Entrega no mesmo dia</li><li><svg viewBox="0 0 24 24"><use href="#i-paw" fill="currentColor"/></svg>Plaquinha gravada na hora</li><li><svg viewBox="0 0 24 24"><use href="#i-paw" fill="currentColor"/></svg>Mais de 40 marcas de ração</li><li><svg viewBox="0 0 24 24"><use href="#i-paw" fill="currentColor"/></svg>Banho com busca em casa</li><li><svg viewBox="0 0 24 24"><use href="#i-paw" fill="currentColor"/></svg>Pet pode entrar na loja</li></ul>
+    </div>
+  </div>
+
+  <!-- LOJA -->
+  <section class="section" id="loja" aria-labelledby="loja-title">
+    <div class="wrap">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-bag"/></svg>Loja</p>
+        <h2 id="loja-title">Escolha, coloque na sacola e mande pelo WhatsApp.</h2>
+        <p class="section-sub">Escolha o tamanho ou o peso e o preço se ajusta na hora. A gente confirma o pedido em minutos e já separa para entrega.</p>
+      </header>
+      <div class="shop-tools" data-reveal>
+        <div class="species" role="radiogroup" aria-label="Para quem é">
+          <label class="sp"><input type="radio" name="pet" value="todos" checked><span><span class="emoji" aria-hidden="true">🐾</span>Todos</span></label>
+          <label class="sp"><input type="radio" name="pet" value="cao"><span><span class="emoji" aria-hidden="true">🐶</span>Cães</span></label>
+          <label class="sp"><input type="radio" name="pet" value="gato"><span><span class="emoji" aria-hidden="true">🐱</span>Gatos</span></label>
+        </div>
+        <div class="tabs-scroller">
+          <div class="t-tabs" role="tablist" aria-label="Categorias">
+            <span class="t-tabs-pill" aria-hidden="true"></span>
+            <button class="t-tab" type="button" role="tab" aria-selected="true" data-cat="todas">Tudo</button>
+            <button class="t-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-cat="alimentacao">Alimentação</button>
+            <button class="t-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-cat="brinquedos">Brinquedos</button>
+            <button class="t-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-cat="conforto">Conforto</button>
+            <button class="t-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-cat="passeio">Passeio</button>
+          </div>
+        </div>
+      </div>
+      <p class="sr-only" aria-live="polite" data-results></p>
+      <div class="products" data-products></div>
+      <noscript><p class="shop-empty">Para comprar, chame a gente no WhatsApp: (19) 99286-2210.</p></noscript>
+      <div class="shop-help" data-reveal>
+        <div><strong>Não achou a ração do seu pet?</strong><p>Temos mais de 40 marcas na loja, incluindo linhas veterinárias. Pergunte e a gente separa.</p></div>
+        <a class="btn btn-ink" href="https://wa.me/5519992862210" data-wa data-msg="Olá, Bigodim! Vocês têm a ração: "><svg class="i i-fill" aria-hidden="true"><use href="#i-wa"/></svg>Perguntar pela minha ração</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ASSINATURA -->
+  <section class="section sub" id="assinatura" aria-labelledby="sub-title">
+    <div class="wrap sub-grid">
+      <div data-reveal>
+        <p class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-repeat"/></svg>Assinatura de ração</p>
+        <h2 id="sub-title">Nunca mais o pote vazio às 22h.</h2>
+        <p class="section-sub">Marque "receber todo mês" na sacola e a ração chega antes de acabar, com 5% de desconto e frete grátis. Sem fidelidade: pausa ou cancela pelo WhatsApp.</p>
+        <ol class="sub-steps">
+          <li><span class="n">1</span><div><strong>Escolha a ração e o peso</strong><span>Na loja aqui do site, como sempre.</span></div></li>
+          <li><span class="n">2</span><div><strong>Ative "receber todo mês"</strong><span>Direto no item, dentro da sacola.</span></div></li>
+          <li><span class="n">3</span><div><strong>A gente avisa e entrega</strong><span>Mensagem 2 dias antes, para confirmar ou adiar.</span></div></li>
+        </ol>
+      </div>
+      <div class="sub-card" data-reveal>
+        <div class="row">
+          <img src="https://images.unsplash.com/photo-1695023265600-07f536e8ca4c?auto=format&fit=crop&w=200&h=200&q=70" alt="" width="72" height="72" loading="lazy">
+          <div><strong>Ração Bigodim Seleção Cães Adultos</strong><small>Pacote de 10,1 kg · todo mês</small></div>
+        </div>
+        <div class="sub-calc">
+          <div><span>Preço avulso</span><span>R$ 249,90</span></div>
+          <div class="save"><span>Desconto da assinatura (5%)</span><span>− R$ 12,50</span></div>
+          <div class="save"><span>Frete</span><span>Grátis</span></div>
+          <div class="total"><span>Você paga</span><span>R$ 237,40</span></div>
+        </div>
+        <button class="btn btn-tang btn-block" type="button" data-sub-add><svg class="i" aria-hidden="true"><use href="#i-repeat"/></svg>Assinar esta ração</button>
+        <p class="sub-note">Em um ano, são R$ 150 de economia, só no desconto.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANHO & TOSA -->
+  <section class="section" id="banho" aria-labelledby="banho-title">
+    <div class="wrap spa-grid">
+      <div class="spa-photos" data-reveal>
+        <div class="p1"><img src="https://images.unsplash.com/photo-1772437883387-8076cf660c65?auto=format&fit=crop&w=800&q=75" alt="Cachorro branco de banho tomado usando bandana azul e gravatinha" width="800" height="1000" loading="lazy" decoding="async"></div>
+        <div class="p2"><img src="https://images.unsplash.com/photo-1577447310651-8453e529e838?auto=format&fit=crop&w=500&q=75" alt="Shih tzu branco penteado ao lado de uma planta" width="500" height="500" loading="lazy" decoding="async"></div>
+      </div>
+      <div data-reveal>
+        <p class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-scissors"/></svg>Banho &amp; tosa</p>
+        <h2 id="banho-title">Volta cheiroso, calmo e de bandana nova.</h2>
+        <p class="section-sub">Secagem silenciosa para quem tem medo de barulho, produtos hipoalergênicos e busca e entrega em casa por R$ 10.</p>
+        <form class="spa-card" id="spa" novalidate>
+          <h3>Agende em 3 toques</h3>
+          <fieldset class="spa-field"><legend>Porte do seu pet</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="porte" value="mini" checked><span>Mini<small>até 5 kg</small></span></label>
+              <label class="opt"><input type="radio" name="porte" value="pequeno"><span>Pequeno<small>5 a 10 kg</small></span></label>
+              <label class="opt"><input type="radio" name="porte" value="medio"><span>Médio<small>10 a 25 kg</small></span></label>
+              <label class="opt"><input type="radio" name="porte" value="grande"><span>Grande<small>+25 kg</small></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="spa-field"><legend>Serviço</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="servico" value="banho" checked><span>Banho</span></label>
+              <label class="opt"><input type="radio" name="servico" value="higienica"><span>Banho + tosa higiênica</span></label>
+              <label class="opt"><input type="radio" name="servico" value="completa"><span>Tosa completa</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="spa-field"><legend>Dia</legend>
+            <div class="opts" data-spa-days></div>
+          </fieldset>
+          <label class="toggle" style="margin-top:16px"><input type="checkbox" id="busca"><span class="t-track"><span class="t-thumb"></span></span>Quero busca e entrega em casa (+ R$ 10)</label>
+          <div class="spa-price"><span data-spa-label>Banho · Mini</span><strong data-spa-price>R$ 55</strong></div>
+          <button class="btn btn-tang btn-block" type="submit"><svg class="i i-fill" aria-hidden="true"><use href="#i-wa"/></svg>Agendar pelo WhatsApp</button>
+          <ul class="spa-incl"><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Corte de unhas</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Limpeza de ouvidos</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Perfume suave</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Bandana de brinde</li></ul>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVALIAÇÕES -->
+  <section class="section reviews" id="avaliacoes" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="rev-head">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg>Avaliações</p>
+          <h2 id="rev-title">Os tutores aprovam. Os pets, mais ainda.</h2>
+        </header>
+        <div class="score" data-reveal><strong>4,9</strong><div><span class="stars" role="img" aria-label="Nota 4,9 de 5"><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg></span><small>Média de 1.200 avaliações</small></div></div>
+      </div>
+      <div class="rev-grid" data-reveal-group>
+        <figure class="rev" data-reveal>
+          <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg></span>
+          <blockquote><p>“Assinei a ração da Mel e esqueci que existe. Chega sempre dois dias antes de acabar, e o desconto já pagou a coleira nova.”</p></blockquote>
+          <figcaption><span class="pet-ph"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&crop=faces&w=120&h=120&q=70" alt="" width="56" height="56" loading="lazy"><span aria-hidden="true">🐶</span></span><span><strong>Débora e a Mel</strong><small>Jardim Pau Preto · assinante</small></span></figcaption>
+        </figure>
+        <figure class="rev rev--tang" data-reveal>
+          <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg></span>
+          <blockquote><p>“O Fred tem pavor de secador e aqui ele volta tranquilo. Buscam em casa, mandam foto durante o banho e devolvem de bandana.”</p></blockquote>
+          <figcaption><span class="pet-ph"><img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?auto=format&fit=crop&crop=faces&w=120&h=120&q=70" alt="" width="56" height="56" loading="lazy"><span aria-hidden="true">✂️</span></span><span><strong>Rodrigo e o Fred</strong><small>Cidade Nova · banho quinzenal</small></span></figcaption>
+        </figure>
+        <figure class="rev" data-reveal>
+          <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg></span>
+          <blockquote><p>“Pedi o arranhador às 11h e chegou antes do almoço acabar. O Pipoca ignorou a caixa e foi direto pro sisal.”</p></blockquote>
+          <figcaption><span class="pet-ph"><img src="https://images.unsplash.com/photo-1516750105099-4b8a83e217ee?auto=format&fit=crop&crop=faces&w=120&h=120&q=70" alt="" width="56" height="56" loading="lazy"><span aria-hidden="true">🐱</span></span><span><strong>Ana Lu e o Pipoca</strong><small>Vila Furlan</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISITE + MAPA -->
+  <section class="section" id="visite" aria-labelledby="visite-title">
+    <div class="wrap">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Visite a loja</p>
+        <h2 id="visite-title">Em frente ao Parque Ecológico. Seu pet pode entrar.</h2>
+        <p class="section-sub">Potinho de água na porta, petisco de boas-vindas no balcão e espaço para ele cheirar tudo antes de escolher.</p>
+      </header>
+      <div class="visit-grid">
+        <div class="map-card" data-reveal>
+          <svg viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="mapa-t">
+            <title id="mapa-t">Mapa ilustrativo: Bigodim Pet Shop na Avenida Presidente Vargas, em frente ao Parque Ecológico de Indaiatuba</title>
+            <rect width="640" height="520" fill="#FFF3E2"/>
+            <g fill="#FFE8CC"><rect x="20" y="20" width="160" height="200" rx="18"/><rect x="250" y="20" width="110" height="200" rx="18"/><rect x="20" y="320" width="160" height="200" rx="18"/><rect x="250" y="320" width="110" height="80" rx="18"/></g>
+            <path d="M400 20h220v200H400z" fill="#D7EFC6" rx="24"/>
+            <path d="M420 120c40-30 80 20 120-10s70 10 80 0v100H420z" fill="#BFE6F7"/>
+            <g fill="#9ED37C"><circle cx="440" cy="60" r="18"/><circle cx="500" cy="48" r="14"/><circle cx="570" cy="70" r="20"/><circle cx="600" cy="190" r="12"/></g>
+            <text x="480" y="208" text-anchor="middle" font-size="15" font-weight="800" fill="#2F6B22">Parque Ecológico</text>
+            <path d="M380 340c60-30 140 0 260-20v200H380z" fill="#E6F4FF"/>
+            <g stroke="#E8D3B4" stroke-width="28" stroke-linecap="round" fill="none"><path d="M-20 270H660"/><path d="M215 -20V560"/><path d="M380 -20V560"/></g>
+            <g stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" fill="none"><path d="M-20 270H660"/><path d="M215 -20V560"/><path d="M380 -20V560"/></g>
+            <path d="M-20 270H396" stroke="#FFD166" stroke-width="3" stroke-dasharray="14 10" fill="none"/>
+            <g font-size="14" font-weight="800" fill="#8A7A66" letter-spacing=".04em"><text x="408" y="275">AV. PRES. VARGAS</text><text transform="translate(221 120) rotate(90)">R. 7 DE SETEMBRO</text></g>
+            <g transform="translate(300 270)">
+              <circle r="44" fill="#FF7A2F" opacity=".16"/>
+              <path d="M0 0C-14-16-22-28-22-40a22 22 0 1 1 44 0C22-28 14-16 0 0Z" fill="#FF7A2F" stroke="#fff" stroke-width="3"/>
+              <circle cy="-40" r="9" fill="#fff"/>
+            </g>
+            <g transform="translate(300 196)"><rect x="-64" y="-22" width="128" height="38" rx="19" fill="#22223B"/><text y="5" text-anchor="middle" font-size="17" font-weight="800" fill="#FFD166">Bigodim 🐾</text></g>
+            <g fill="#22223B" opacity=".12"><use href="#i-paw" x="70" y="400" width="34" height="34"/><use href="#i-paw" x="112" y="440" width="28" height="28"/><use href="#i-paw" x="150" y="410" width="30" height="30"/></g>
+          </svg>
+        </div>
+        <div class="store-card" data-reveal>
+          <div class="store-ph"><img src="https://images.unsplash.com/photo-1733451629760-d5fc1c818698?auto=format&fit=crop&w=800&q=72" alt="Cachorro caramelo passeando pelo corredor de uma loja de produtos pet" width="800" height="450" loading="lazy" decoding="async"></div>
+          <div class="s-row"><span class="ico" style="--c:var(--tang-50)" aria-hidden="true"><svg class="i" style="color:#B5470C"><use href="#i-pin"/></svg></span><div><strong>Av. Presidente Vargas, 1520</strong><span>Centro, Indaiatuba – SP</span></div></div>
+          <div class="s-row"><span class="ico" style="--c:var(--leaf-50)" aria-hidden="true"><svg class="i" style="color:#1E7A53"><use href="#i-truck"/></svg></span><div><strong>Entrega no mesmo dia</strong><span>Pedidos até 15h. Grátis acima de R$ 150.</span></div></div>
+          <div class="hours">
+            <div class="hours-top"><strong>Horários</strong><p class="status" data-status data-state="closed"><span class="dot" aria-hidden="true"></span><span data-status-text>Todos os dias</span></p></div>
+            <ul>
+              <li data-day="1"><span>Segunda a sexta<em class="today-tag" hidden>Hoje</em></span><span>9h às 19h</span></li>
+              <li data-day="6"><span>Sábado<em class="today-tag" hidden>Hoje</em></span><span>9h às 17h</span></li>
+              <li data-day="0"><span>Domingo<em class="today-tag" hidden>Hoje</em></span><span>9h às 13h</span></li>
+            </ul>
+          </div>
+          <div class="s-actions">
+            <a class="btn btn-tang" href="https://wa.me/5519992862210" data-wa><svg class="i i-fill" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Parque%20Ecol%C3%B3gico%2C%20Indaiatuba%20-%20SP" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-nav"/></svg>Como chegar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a href="#inicio" class="brand" aria-label="Bigodim Pet Shop, voltar ao início"><svg class="brand-mark" aria-hidden="true"><use href="#i-mark"/></svg><span class="brand-name">bigodim</span></a>
+      <p class="footer-about">Pet shop de bairro em Indaiatuba desde 2017. Ração, acessórios, assinatura e banho e tosa, com entrega no mesmo dia.</p>
+    </div>
+    <nav aria-label="Rodapé">
+      <h3>Navegue</h3>
+      <ul class="footer-links"><li><a href="#loja">Loja</a></li><li><a href="#assinatura">Assinatura de ração</a></li><li><a href="#banho">Banho &amp; tosa</a></li><li><a href="#visite">Visite a loja</a></li></ul>
+    </nav>
+    <div>
+      <h3>Horários</h3>
+      <ul class="footer-links"><li>Seg a sex · 9h às 19h</li><li>Sábado · 9h às 17h</li><li>Domingo · 9h às 13h</li></ul>
+    </div>
+    <div>
+      <h3>Pagamento</h3>
+      <div class="pay"><span>Pix</span><span>Crédito</span><span>Débito</span><span>Na entrega</span></div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© <span data-year>2026</span> Bigodim Pet Shop. Todos os direitos reservados.</p>
+    <p class="credit">Site criado por <a href="https://wa.me/5519992862210" data-wa data-msg="Olá, Samuel! Vi o site do Bigodim Pet Shop no seu portfólio e quero um site assim para o meu negócio.">Samuel Bueno — (19) 99286-2210</a></p>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/5519992862210" data-wa aria-label="Falar com o Bigodim pelo WhatsApp">
+  <svg class="i i-fill" aria-hidden="true"><use href="#i-wa"/></svg>
+  <span class="wa-label" aria-hidden="true">Fale com a gente</span>
+</a>
+
+<!-- Barra da sacola -->
+<button class="cart-bar" type="button" data-open-cart inert>
+  <span class="cb-ico"><svg class="i" aria-hidden="true"><use href="#i-bag"/></svg><span class="count" data-count>0</span></span>
+  <span class="cb-text"><strong>Ver sacola</strong><small data-bar-ship>Frete grátis acima de R$ 150</small></span>
+  <span class="cb-total" data-bar-total>R$ 0,00</span>
+</button>
+
+<!-- Gaveta da sacola -->
+<div class="backdrop" data-close-cart></div>
+<aside class="drawer" id="sacola" role="dialog" aria-modal="true" aria-labelledby="sacola-title" inert>
+  <div class="d-head">
+    <h2 id="sacola-title">Sua sacola</h2>
+    <button class="icon-btn" type="button" data-close-cart aria-label="Fechar sacola"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="d-body">
+    <div class="c-empty" data-empty>
+      <span class="em" aria-hidden="true">🦴</span>
+      <strong>Sua sacola está vazia</strong>
+      <p>Que tal começar pela ração ou por um brinquedo novo?</p>
+      <a class="btn btn-tang" href="#loja" data-close-cart>Ver produtos</a>
+    </div>
+    <div class="ship" data-ship><p data-ship-text></p><div class="ship-track"><div class="ship-fill" data-ship-fill></div></div></div>
+    <ul class="c-list" data-list></ul>
+    <form class="order" id="pedido" novalidate data-order>
+      <fieldset class="field"><legend>Como você quer receber?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="receber" value="Entrega" checked><span>Entrega<small>hoje, se pedir até 15h</small></span></label>
+          <label class="opt"><input type="radio" name="receber" value="Retirada na loja"><span>Retirar na loja<small>pronto em 30 min</small></span></label>
+        </div>
+      </fieldset>
+      <div class="field" data-field="end">
+        <label for="end">Endereço de entrega</label>
+        <input type="text" id="end" autocomplete="street-address" placeholder="Rua, número e bairro" aria-describedby="err-end">
+        <p class="err" id="err-end">Informe o endereço para a entrega.</p>
+      </div>
+      <div class="grid-2">
+        <div class="field" data-field="nome">
+          <label for="nome">Seu nome</label>
+          <input type="text" id="nome" autocomplete="given-name" aria-describedby="err-nome">
+          <p class="err" id="err-nome">Diga seu nome.</p>
+        </div>
+        <div class="field">
+          <label for="pet">Nome do pet <span class="opt-t">(opcional)</span></label>
+          <input type="text" id="pet" placeholder="Ex.: Mel">
+        </div>
+      </div>
+      <fieldset class="field"><legend>Pagamento</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="pag" value="Pix" checked><span>Pix</span></label>
+          <label class="opt"><input type="radio" name="pag" value="Cartão na entrega"><span>Cartão na entrega</span></label>
+          <label class="opt"><input type="radio" name="pag" value="Dinheiro"><span>Dinheiro</span></label>
+        </div>
+      </fieldset>
+      <div class="field">
+        <label for="obs">Observações <span class="opt-t">(opcional)</span></label>
+        <textarea id="obs" rows="2" placeholder="Ex.: nome para gravar na plaquinha, troco para R$ 100"></textarea>
+      </div>
+    </form>
+  </div>
+  <div class="d-foot" data-foot>
+    <div class="sum">
+      <div><span>Produtos</span><span data-s-sub>R$ 0,00</span></div>
+      <div class="disc" data-s-disc-row hidden><span>Desconto da assinatura</span><span data-s-disc>− R$ 0,00</span></div>
+      <div><span>Frete</span><span data-s-ship>Grátis</span></div>
+      <div class="tot"><span>Total</span><span data-s-total>R$ 0,00</span></div>
+    </div>
+    <button class="btn btn-tang btn-block" type="submit" form="pedido"><svg class="i i-fill" aria-hidden="true"><use href="#i-wa"/></svg>Enviar pedido pelo WhatsApp</button>
+  </div>
+</aside>
+
+<div class="toast-region" role="status" aria-live="polite">
+  <div class="toast t-toast"><span class="tick" aria-hidden="true"><svg class="i"><use href="#i-check"/></svg></span><span data-toast-text></span></div>
+</div>
+
+<template id="tpl-item">
+  <li class="c-item">
+    <img alt="" width="60" height="60">
+    <div>
+      <div class="c-top"><div><p class="c-name"></p><p class="c-var"></p></div><p class="c-price"></p></div>
+      <div class="c-bottom">
+        <div class="qty"><button type="button" data-q="-1"><svg class="i" aria-hidden="true"><use href="#i-minus"/></svg></button><output></output><button type="button" data-q="1"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+        <label class="toggle" data-sub-wrap><input type="checkbox" data-sub><span class="t-track"><span class="t-thumb"></span></span>Receber todo mês (−5%)</label>
+      </div>
+    </div>
+  </li>
+</template>
+
+<script>
+(() => {
+  'use strict';
+
+  /* ===== Configuração ===== */
+  const WHATSAPP = '5519992862210';
+  const DEFAULT_MSG = 'Olá, Bigodim! Vim pelo site e quero fazer um pedido. 🐾';
+  const FREE_SHIP = 150;
+  const SHIP_FEE = 9.9;
+  const SUB_OFF = 0.05;
+  const CUTOFF = 15; // pedidos até 15h saem no mesmo dia
+  const STORE_KEY = 'bigodim:sacola';
+  const HOURS = { 0: [9, 13], 1: [9, 19], 2: [9, 19], 3: [9, 19], 4: [9, 19], 5: [9, 19], 6: [9, 17] };
+  const WEEK = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
+  const WEEK_SHORT = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+  const U = (id, w) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=72`;
+
+  // Produtos (edite aqui). sub: pode entrar na assinatura mensal.
+  const PRODUTOS = [
+    { id: 'racao-cao', nome: 'Ração Bigodim Seleção Cães Adultos', desc: 'Frango e arroz, sem corantes. Para cães de todos os portes.', pet: ['cao'], cat: 'alimentacao', foto: '1695023265600-07f536e8ca4c', badges: [['Mais vendido', 'var(--butter)']], sub: true, vars: [['1 kg', 34.9], ['3 kg', 89.9], ['10,1 kg', 249.9]], def: 2 },
+    { id: 'racao-gato', nome: 'Ração Bigodim Seleção Gatos Castrados', desc: 'Controle de peso e saúde urinária. Croquete pequeno.', pet: ['gato'], cat: 'alimentacao', foto: '1764576504536-dbdfa4cb1d9a', badges: [['Assinável', 'var(--leaf-50)']], sub: true, vars: [['1 kg', 39.9], ['3 kg', 104.9], ['7,5 kg', 229.9]], def: 1 },
+    { id: 'biscoito', nome: 'Biscoito ossinho natural', desc: 'Assado, sem corantes, sabor carne e cenoura.', pet: ['cao'], cat: 'alimentacao', foto: '1568640347023-a616a30bc3bd', badges: [['Natural', 'var(--leaf-50)']], vars: [['250 g', 18.9], ['500 g', 32.9]], def: 1 },
+    { id: 'comedouro', nome: 'Comedouro inox antiderrapante', desc: 'Vai na lava-louças e não arrasta no piso.', pet: ['cao', 'gato'], cat: 'alimentacao', foto: '1767023024653-3d6f74909ccf', badges: [], vars: [['P', 29.9], ['M', 39.9], ['G', 49.9]], def: 1 },
+    { id: 'pelucia-elefante', nome: 'Pelúcia elefante com apito', desc: 'Costura dupla e enchimento antialérgico.', pet: ['cao'], cat: 'brinquedos', foto: '1591946614720-90a587da4a36', badges: [], vars: [['Único', 49.9]], def: 0 },
+    { id: 'pelucia-galinha', nome: 'Pelúcia galinha barulhenta', desc: 'A preferida de quem adora buscar e trazer.', pet: ['cao'], cat: 'brinquedos', foto: '1627323721367-94128c3fa0f7', badges: [['−25%', 'var(--tang-50)']], old: 59.9, vars: [['Único', 44.9]], def: 0 },
+    { id: 'mordedor', nome: 'Mordedor ultrarresistente', desc: 'Borracha natural para quem destrói tudo.', pet: ['cao'], cat: 'brinquedos', foto: '1535294435445-d7249524ef2e', badges: [], vars: [['P', 39.9], ['M', 59.9], ['G', 79.9]], def: 1 },
+    { id: 'arranhador', nome: 'Arranhador de sisal com bolinha', desc: 'Base pesada que não tomba. 60 cm de altura.', pet: ['gato'], cat: 'brinquedos', foto: '1545249390-6bdfa286032f', badges: [['Novo', 'var(--rose-50)']], vars: [['Único', 129.9]], def: 0 },
+    { id: 'varinha', nome: 'Varinha de penas com refil', desc: 'Gasta a energia antes da madrugada.', pet: ['gato'], cat: 'brinquedos', foto: '1638826595775-e2eae86cda8e', badges: [], vars: [['Único', 24.9]], def: 0 },
+    { id: 'cama-nuvem', nome: 'Cama nuvem', desc: 'Pelúcia macia com borda para apoiar o queixo.', pet: ['cao', 'gato'], cat: 'conforto', foto: '1601758123927-4f7acc7da589', badges: [['Mais vendido', 'var(--butter)']], vars: [['P', 129.9], ['M', 189.9], ['G', 249.9]], def: 1 },
+    { id: 'cama-box', nome: 'Cama box com cobertor', desc: 'Espuma que não deforma e capa removível.', pet: ['cao'], cat: 'conforto', foto: '1581888227599-779811939961', badges: [], vars: [['M', 199.9], ['G', 259.9]], def: 0 },
+    { id: 'peitoral', nome: 'Kit peitoral + guia', desc: 'Peitoral acolchoado que não enforca e guia de 1,5 m.', pet: ['cao'], cat: 'passeio', foto: '1773086727839-8d9180b510fc', badges: [], vars: [['P', 89.9], ['M', 99.9], ['G', 109.9]], def: 1 },
+    { id: 'coleira', nome: 'Coleira com plaquinha gravada', desc: 'Nome e telefone gravados na hora. Diga na observação.', pet: ['cao', 'gato'], cat: 'passeio', foto: '1667716705760-233650f8f3fe', badges: [['Gravamos na hora', 'var(--sky-50)']], vars: [['P', 59.9], ['M', 69.9], ['G', 79.9]], def: 1 }
+  ];
+  const SPA = { banho: { nome: 'Banho', p: [55, 65, 80, 100] }, higienica: { nome: 'Banho + tosa higiênica', p: [70, 80, 95, 120] }, completa: { nome: 'Tosa completa', p: [90, 105, 125, 160] } };
+  const PORTES = { mini: ['Mini', 0], pequeno: ['Pequeno', 1], medio: ['Médio', 2], grande: ['Grande', 3] };
+
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const root = document.documentElement;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
+  const brl0 = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', minimumFractionDigits: 0, maximumFractionDigits: 0 });
+  const waLink = (msg) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+  const smooth = () => (reduceMotion.matches ? 'auto' : 'smooth');
+  const round2 = (n) => Math.round(n * 100) / 100;
+
+  /* ===== WhatsApp ===== */
+  $$('[data-wa]').forEach((a) => { a.href = waLink(a.dataset.msg || DEFAULT_MSG); a.target = '_blank'; a.rel = 'noopener'; });
+
+  /* ===== Header e menu ===== */
+  const header = $('.site-header');
+  const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 40);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+  const toggle = $('.menu-toggle');
+  const menu = $('#menu-mobile');
+  const setMenu = (open) => {
+    root.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    menu.inert = !open;
+  };
+  toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+  $$('a', menu).forEach((a) => a.addEventListener('click', () => setMenu(false)));
+  window.matchMedia('(min-width: 1080px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+
+  /* ===== Hora de São Paulo: status, corte de entrega e dias ===== */
+  function nowSP() {
+    const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: 'numeric', day: 'numeric', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+    const get = (t) => (parts.find((p) => p.type === t) || {}).value;
+    return { y: +get('year'), m: +get('month'), d: +get('day'), wd: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(get('weekday')), minutes: (+get('hour') % 24) * 60 + +get('minute') };
+  }
+  function renderTime() {
+    const { wd, minutes } = nowSP();
+    const t = HOURS[wd];
+    let s;
+    if (t && minutes >= t[0] * 60 && minutes < t[1] * 60) s = t[1] * 60 - minutes <= 30 ? { state: 'soon', text: `Fechando em breve · até ${t[1]}h` } : { state: 'open', text: `Aberto agora · até ${t[1]}h` };
+    else if (t && minutes < t[0] * 60) s = { state: 'closed', text: `Abre hoje às ${t[0]}h` };
+    else s = { state: 'closed', text: `Fechado agora · abre amanhã às ${HOURS[(wd + 1) % 7][0]}h` };
+    $$('[data-status]').forEach((el) => { el.dataset.state = s.state; $('[data-status-text]', el).textContent = s.text; });
+    const rowDay = wd >= 1 && wd <= 5 ? 1 : wd;
+    $$('[data-day]').forEach((li) => { const on = +li.dataset.day === rowDay; li.classList.toggle('is-today', on); $('.today-tag', li).hidden = !on; });
+    // Corte para entrega no mesmo dia
+    const cutoff = Math.min(CUTOFF * 60, t ? t[1] * 60 : 0);
+    const left = cutoff - Math.max(minutes, t ? t[0] * 60 : minutes);
+    const el = $('[data-cutoff]');
+    if (t && minutes < cutoff) {
+      const h = Math.floor(left / 60), m = left % 60;
+      el.innerHTML = `Peça nas próximas <b>${h ? `${h}h${String(m).padStart(2, '0')}` : `${m} min`}</b> e receba <b>hoje</b> · frete grátis acima de R$ 150`;
+    } else {
+      el.innerHTML = `Peça agora e receba <b>amanhã</b> · frete grátis acima de R$ 150`;
+    }
+  }
+  renderTime();
+  setInterval(renderTime, 30000);
+
+  /* ===== Toast ===== */
+  const toastEl = $('.t-toast');
+  let toastTimer;
+  function toast(text) {
+    $('[data-toast-text]').textContent = text;
+    toastEl.classList.add('is-open');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('is-open'), 2600);
+  }
+
+  /* ===== Vitrine ===== */
+  const grid = $('[data-products]');
+  const filt = { pet: 'todos', cat: 'todas' };
+  const petLabel = (p) => (p.pet.length > 1 ? 'Cães e gatos' : p.pet[0] === 'cao' ? 'Para cães' : 'Para gatos');
+
+  function card(p, i) {
+    const art = document.createElement('article');
+    art.className = 'prod is-new';
+    art.style.setProperty('--pd', `${Math.min(i, 8) * 45}ms`);
+    art.dataset.id = p.id;
+    const single = p.vars.length === 1;
+    art.innerHTML = `
+      <div class="prod-photo"><img src="${U(p.foto, 520)}" srcset="${U(p.foto, 320)} 320w, ${U(p.foto, 520)} 520w" sizes="(min-width: 1100px) 280px, (min-width: 760px) 30vw, 46vw" alt="" width="520" height="520" loading="lazy" decoding="async">
+        <div class="badges">${p.badges.map(([t, c]) => `<span class="badge" style="--b:${c}">${t}</span>`).join('')}</div></div>
+      <div class="prod-body">
+        <p class="prod-for">${petLabel(p)}</p>
+        <h3 class="prod-name">${p.nome}</h3>
+        <p class="prod-desc">${p.desc}</p>
+        ${single ? '' : `<div class="vars" role="radiogroup" aria-label="Tamanho de ${p.nome}">${p.vars.map(([v], k) => `<label class="var"><input type="radio" name="v-${p.id}" value="${k}" ${k === p.def ? 'checked' : ''}><span>${v}</span></label>`).join('')}</div>`}
+        <div class="prod-foot">
+          <p class="price" data-price></p>
+          <button class="add" type="button" data-add aria-label="Adicionar ${p.nome} à sacola"><span class="ico-slot"><svg class="i ico-plus" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i ico-check" aria-hidden="true"><use href="#i-check"/></svg></span></button>
+        </div>
+      </div>`;
+    updatePrice(art, p, false);
+    return art;
+  }
+  function currentVar(art, p) {
+    const r = art.querySelector(`input[name="v-${p.id}"]:checked`);
+    return r ? +r.value : p.def;
+  }
+  function updatePrice(art, p, animate) {
+    const k = currentVar(art, p);
+    const price = p.vars[k][1];
+    const el = $('[data-price]', art);
+    el.innerHTML = `${brl.format(price)}${p.old ? `<small>era ${brl.format(p.old)}</small>` : p.sub ? `<small>${brl.format(price * (1 - SUB_OFF))} na assinatura</small>` : ''}`;
+    if (animate) { el.classList.remove('is-changing'); void el.offsetWidth; el.classList.add('is-changing'); }
+  }
+  function renderGrid() {
+    const list = PRODUTOS.filter((p) => (filt.pet === 'todos' || p.pet.includes(filt.pet)) && (filt.cat === 'todas' || p.cat === filt.cat));
+    if (!list.length) {
+      grid.innerHTML = '<p class="shop-empty">Nada por aqui nessa combinação. Fale com a gente no WhatsApp: temos muito mais na loja.</p>';
+    } else {
+      grid.replaceChildren(...list.map(card));
+    }
+    $('[data-results]').textContent = `${list.length} produtos`;
+  }
+  grid.addEventListener('change', (e) => {
+    const art = e.target.closest('.prod');
+    if (!art) return;
+    updatePrice(art, PRODUTOS.find((p) => p.id === art.dataset.id), true);
+  });
+  $$('input[name="pet"]').forEach((r) => r.addEventListener('change', () => { filt.pet = r.value; renderGrid(); }));
+
+  // Abas de categoria (transitions.dev: tabs sliding)
+  const bar = $('.t-tabs');
+  const pill = $('.t-tabs-pill', bar);
+  const tabs = $$('.t-tab', bar);
+  const moveTo = (tab, animate) => {
+    if (!animate) pill.style.transition = 'none';
+    pill.style.transform = `translateX(${tab.offsetLeft}px)`;
+    pill.style.width = `${tab.offsetWidth}px`;
+    if (!animate) { void pill.offsetWidth; pill.style.transition = ''; }
+  };
+  const activeTab = () => tabs.find((t) => t.getAttribute('aria-selected') === 'true');
+  function selectTab(tab, focus) {
+    tabs.forEach((t) => { const on = t === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+    moveTo(tab, true);
+    const sc = bar.parentElement;
+    sc.scrollTo({ left: tab.offsetLeft - (sc.clientWidth - tab.offsetWidth) / 2, behavior: smooth() });
+    filt.cat = tab.dataset.cat;
+    renderGrid();
+    if (focus) tab.focus();
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => selectTab(tab));
+    tab.addEventListener('keydown', (e) => {
+      const map = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 };
+      if (!(e.key in map)) return;
+      e.preventDefault();
+      selectTab(tabs[(map[e.key] + tabs.length) % tabs.length], true);
+    });
+  });
+  const snap = () => moveTo(activeTab(), false);
+  requestAnimationFrame(snap);
+  window.addEventListener('resize', snap);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(snap);
+  renderGrid();
+
+  /* ===== Sacola ===== */
+  let cart = [];
+  try { cart = JSON.parse(localStorage.getItem(STORE_KEY)) || []; } catch (e) { cart = []; }
+  if (!Array.isArray(cart)) cart = [];
+  cart = cart.filter((it) => PRODUTOS.some((p) => p.id === it.id));
+  const save = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(cart)); } catch (e) { /* sem armazenamento */ } };
+  const prodOf = (it) => PRODUTOS.find((p) => p.id === it.id);
+  const lineInfo = (it) => {
+    const p = prodOf(it);
+    const unit = p.vars[it.v][1];
+    const full = unit * it.qty;
+    const disc = it.sub ? round2(full * SUB_OFF) : 0;
+    return { p, unit, full, disc, label: p.vars[it.v][0] };
+  };
+  function totals() {
+    let sub = 0, disc = 0, qty = 0, hasSub = false;
+    cart.forEach((it) => { const l = lineInfo(it); sub += l.full; disc += l.disc; qty += it.qty; if (it.sub) hasSub = true; });
+    const delivery = $('input[name="receber"]:checked').value === 'Entrega';
+    const goods = sub - disc;
+    const ship = !delivery || goods >= FREE_SHIP || hasSub ? 0 : SHIP_FEE;
+    return { sub, disc, qty, goods, ship, total: goods + ship, delivery, hasSub };
+  }
+
+  const list = $('[data-list]');
+  const tpl = $('#tpl-item');
+  const bar2 = $('.cart-bar');
+
+  function renderCart(bump) {
+    const t = totals();
+    $$('[data-count]').forEach((c) => {
+      c.textContent = t.qty;
+      if (bump) { c.classList.remove('bump'); void c.offsetWidth; c.classList.add('bump'); }
+    });
+    $('.cart-btn').setAttribute('aria-label', `Abrir sacola, ${t.qty} ${t.qty === 1 ? 'item' : 'itens'}`);
+    bar2.classList.toggle('is-visible', t.qty > 0);
+    bar2.inert = t.qty === 0;
+    $('[data-bar-total]').textContent = brl.format(t.total);
+    const missing = FREE_SHIP - t.goods;
+    $('[data-bar-ship]').textContent = t.hasSub || missing <= 0 ? 'Frete grátis garantido 🎉' : `Faltam ${brl.format(missing)} para frete grátis`;
+    // Barra de frete grátis
+    const ship = $('[data-ship]');
+    const free = t.hasSub || missing <= 0;
+    ship.classList.toggle('is-free', free);
+    $('[data-ship-text]').innerHTML = !t.delivery ? 'Retirada na loja: sem frete.' : free ? 'Oba! Seu frete é grátis. 🎉' : `Faltam <b>${brl.format(missing)}</b> para o frete grátis.`;
+    $('[data-ship-fill]').style.width = `${!t.delivery || free ? 100 : Math.min(100, (t.goods / FREE_SHIP) * 100)}%`;
+    // Lista
+    const empty = !cart.length;
+    $('[data-empty]').hidden = !empty;
+    ship.hidden = empty;
+    $('[data-order]').hidden = empty;
+    $('[data-foot]').hidden = empty;
+    list.replaceChildren(...cart.map((it, idx) => {
+      const l = lineInfo(it);
+      const li = tpl.content.firstElementChild.cloneNode(true);
+      li.dataset.idx = idx;
+      const img = $('img', li);
+      img.src = U(l.p.foto, 140);
+      $('.c-name', li).textContent = l.p.nome;
+      $('.c-var', li).textContent = l.label === 'Único' ? (it.sub ? 'Todo mês' : '') : `${l.label}${it.sub ? ' · todo mês' : ''}`;
+      $('.c-price', li).innerHTML = it.sub ? `${brl.format(l.full - l.disc)}<s>${brl.format(l.full)}</s>` : brl.format(l.full);
+      $('output', li).textContent = it.qty;
+      $('[data-q="-1"]', li).setAttribute('aria-label', it.qty === 1 ? `Remover ${l.p.nome}` : `Tirar um ${l.p.nome}`);
+      $('[data-q="1"]', li).setAttribute('aria-label', `Adicionar mais um ${l.p.nome}`);
+      const subWrap = $('[data-sub-wrap]', li);
+      if (l.p.sub) { $('[data-sub]', li).checked = !!it.sub; } else { subWrap.remove(); }
+      return li;
+    }));
+    // Resumo
+    $('[data-s-sub]').textContent = brl.format(t.sub);
+    $('[data-s-disc-row]').hidden = !t.disc;
+    $('[data-s-disc]').textContent = `− ${brl.format(t.disc)}`;
+    $('[data-s-ship]').textContent = !t.delivery ? 'Retirada' : t.ship ? brl.format(t.ship) : 'Grátis';
+    $('[data-s-total]').textContent = brl.format(t.total);
+  }
+
+  function addToCart(id, v, opts = {}) {
+    const p = PRODUTOS.find((x) => x.id === id);
+    const found = cart.find((it) => it.id === id && it.v === v);
+    if (found) { found.qty += 1; if (opts.sub) found.sub = true; }
+    else cart.push({ id, v, qty: 1, sub: !!opts.sub });
+    save();
+    renderCart(true);
+    toast(`${p.nome}${p.vars.length > 1 ? ` (${p.vars[v][0]})` : ''} foi para a sacola`);
+  }
+
+  grid.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-add]');
+    if (!btn) return;
+    const art = btn.closest('.prod');
+    const p = PRODUTOS.find((x) => x.id === art.dataset.id);
+    addToCart(p.id, currentVar(art, p));
+    btn.classList.add('is-added');
+    clearTimeout(btn._t);
+    btn._t = setTimeout(() => btn.classList.remove('is-added'), 1300);
+  });
+  $('[data-sub-add]').addEventListener('click', () => { addToCart('racao-cao', 2, { sub: true }); openCart(); });
+
+  list.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-q]');
+    if (!b) return;
+    const idx = +b.closest('.c-item').dataset.idx;
+    const d = +b.dataset.q;
+    cart[idx].qty += d;
+    const removed = cart[idx].qty <= 0;
+    if (removed) cart.splice(idx, 1);
+    save();
+    renderCart(false);
+    const again = !removed && $(`.c-item[data-idx="${idx}"] [data-q="${d}"]`, list);
+    if (again) again.focus(); else if (!cart.length) $('.d-head .icon-btn').focus();
+  });
+  list.addEventListener('change', (e) => {
+    if (!e.target.matches('[data-sub]')) return;
+    const idx = +e.target.closest('.c-item').dataset.idx;
+    cart[idx].sub = e.target.checked;
+    save();
+    renderCart(false);
+    const t = $(`.c-item[data-idx="${idx}"] [data-sub]`, list);
+    if (t) t.focus();
+  });
+
+  // Gaveta
+  const drawer = $('#sacola');
+  let lastFocus = null;
+  function openCart() {
+    lastFocus = document.activeElement;
+    setMenu(false);
+    root.classList.add('drawer-open');
+    drawer.inert = false;
+    setTimeout(() => $('.d-head .icon-btn').focus(), 80);
+  }
+  function closeCart(restore = true) {
+    root.classList.remove('drawer-open');
+    drawer.inert = true;
+    if (restore && lastFocus && document.contains(lastFocus) && !lastFocus.inert) lastFocus.focus();
+  }
+  $$('[data-open-cart]').forEach((b) => b.addEventListener('click', openCart));
+  $$('[data-close-cart]').forEach((b) => b.addEventListener('click', () => closeCart(b.tagName !== 'A')));
+  drawer.addEventListener('keydown', (e) => {
+    if (e.key !== 'Tab') return;
+    const f = $$('a[href], button:not([disabled]), input, textarea', drawer).filter((x) => x.offsetParent !== null || x.type === 'radio' || x.type === 'checkbox');
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (root.classList.contains('drawer-open')) closeCart();
+    else if (root.classList.contains('menu-open')) { setMenu(false); toggle.focus(); }
+  });
+
+  // Pedido
+  const order = $('#pedido');
+  const endBox = $('[data-field="end"]');
+  const endIn = $('#end');
+  const nomeIn = $('#nome');
+  order.addEventListener('change', (e) => {
+    if (e.target.name === 'receber') { endBox.hidden = e.target.value !== 'Entrega'; endBox.classList.remove('is-invalid'); renderCart(false); }
+  });
+  endIn.addEventListener('input', () => endBox.classList.remove('is-invalid'));
+  nomeIn.addEventListener('input', () => $('[data-field="nome"]').classList.remove('is-invalid'));
+  function fail(box, input) {
+    box.classList.add('is-invalid');
+    box.classList.remove('is-shaking');
+    void box.offsetWidth;
+    box.classList.add('is-shaking');
+    input.focus();
+  }
+  order.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!cart.length) return;
+    const t = totals();
+    if (t.delivery && !endIn.value.trim()) return fail(endBox, endIn);
+    if (!nomeIn.value.trim()) return fail($('[data-field="nome"]'), nomeIn);
+    const pet = $('#pet').value.trim();
+    const obs = $('#obs').value.trim();
+    const lines = [`Olá, Bigodim! Quero fazer um pedido${pet ? ` para ${pet}` : ''} 🐾`, ''];
+    cart.forEach((it) => {
+      const l = lineInfo(it);
+      lines.push(`• ${it.qty}x ${l.p.nome}${l.label !== 'Único' ? ` (${l.label})` : ''}: ${brl.format(l.full - l.disc)}${it.sub ? ' · ASSINATURA mensal (−5%)' : ''}`);
+    });
+    lines.push('', `Produtos: ${brl.format(t.sub)}`);
+    if (t.disc) lines.push(`Desconto assinatura: −${brl.format(t.disc)}`);
+    lines.push(`Frete: ${!t.delivery ? 'retirada na loja' : t.ship ? brl.format(t.ship) : 'grátis'}`, `Total: ${brl.format(t.total)}`, '');
+    lines.push(`Receber: ${t.delivery ? `entrega em ${endIn.value.trim()}` : 'retirada na loja'}`);
+    lines.push(`Pagamento: ${$('input[name="pag"]:checked').value}`);
+    lines.push(`Nome: ${nomeIn.value.trim()}`);
+    if (obs) lines.push(`Obs.: ${obs}`);
+    window.open(waLink(lines.join('\n')), '_blank', 'noopener');
+    toast('Abrimos o WhatsApp com seu pedido. É só enviar!');
+  });
+  renderCart(false);
+
+  /* ===== Banho & tosa ===== */
+  const spa = $('#spa');
+  const daysBox = $('[data-spa-days]');
+  (function buildDays() {
+    const n = nowSP();
+    const out = [];
+    for (let i = 0; i < 7 && out.length < 5; i++) {
+      const dt = new Date(Date.UTC(n.y, n.m - 1, n.d + i, 12));
+      const wd = dt.getUTCDay();
+      if (wd === 0) continue; // banho só de segunda a sábado
+      if (i === 0 && n.minutes > 16 * 60) continue;
+      const label = i === 0 ? 'Hoje' : i === 1 ? 'Amanhã' : WEEK_SHORT[wd];
+      const date = `${String(dt.getUTCDate()).padStart(2, '0')}/${String(dt.getUTCMonth() + 1).padStart(2, '0')}`;
+      out.push(`<label class="opt"><input type="radio" name="dia" value="${i === 0 ? 'hoje' : i === 1 ? 'amanhã' : WEEK[wd]}, ${date}" ${out.length === 0 ? 'checked' : ''}><span>${label}<small>${date}</small></span></label>`);
+    }
+    daysBox.innerHTML = out.join('');
+  })();
+  function spaCalc() {
+    const porte = $('input[name="porte"]:checked', spa).value;
+    const serv = $('input[name="servico"]:checked', spa).value;
+    const busca = $('#busca').checked;
+    const price = SPA[serv].p[PORTES[porte][1]] + (busca ? 10 : 0);
+    $('[data-spa-label]').textContent = `${SPA[serv].nome} · ${PORTES[porte][0]}${busca ? ' · com busca' : ''}`;
+    const el = $('[data-spa-price]');
+    el.textContent = brl0.format(price);
+    el.classList.remove('is-changing'); void el.offsetWidth; el.classList.add('price', 'is-changing');
+    return { porte, serv, busca, price };
+  }
+  spa.addEventListener('change', spaCalc);
+  spa.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const s = spaCalc();
+    const dia = $('input[name="dia"]:checked', spa);
+    const msg = [
+      'Olá, Bigodim! Quero agendar banho e tosa:',
+      '',
+      `Serviço: ${SPA[s.serv].nome}`,
+      `Porte: ${PORTES[s.porte][0]}`,
+      `Dia: ${dia ? dia.value : 'a combinar'}`,
+      `Busca e entrega em casa: ${s.busca ? 'sim' : 'não'}`,
+      `Valor estimado: ${brl0.format(s.price)}`,
+      '',
+      'Qual horário vocês têm?'
+    ].join('\n');
+    window.open(waLink(msg), '_blank', 'noopener');
+    toast('Abrimos o WhatsApp com o agendamento!');
+  });
+  spaCalc();
+
+  /* ===== Revelação ao rolar ===== */
+  $$('[data-reveal-group]').forEach((g) => $$(':scope > [data-reveal]', g).forEach((el, i) => el.style.setProperty('--d', `${Math.min(i, 6) * 80}ms`)));
+  const revealEls = $$('[data-reveal]');
+  const finish = (el) => { el.removeAttribute('data-reveal'); el.classList.remove('is-in'); el.style.removeProperty('--d'); };
+  if ('IntersectionObserver' in window && !reduceMotion.matches) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        io.unobserve(en.target);
+        en.target.classList.add('is-in');
+        setTimeout(() => finish(en.target), 950 + (parseFloat(en.target.style.getPropertyValue('--d')) || 0));
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    revealEls.forEach((el) => io.observe(el));
+  } else {
+    revealEls.forEach(finish);
+  }
+
+  /* ===== Link ativo ===== */
+  const navLinks = $$('.nav-desktop a');
+  if ('IntersectionObserver' in window) {
+    const map = new Map(navLinks.map((a) => [a.getAttribute('href').slice(1), a]));
+    const inView = new Set();
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach((en) => { if (en.isIntersecting) inView.add(en.target.id); else inView.delete(en.target.id); });
+      const cur = [...map.keys()].find((id) => inView.has(id));
+      navLinks.forEach((a) => a.classList.toggle('is-active', a === map.get(cur)));
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    map.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
+  }
+
+  $$('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+})();
+</script>
+</body>
+</html>
